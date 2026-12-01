@@ -60,4 +60,4 @@ Post-AGI Economics is a research programme within [RawThoughts](https://rawthoug
 
 New work on what stays scarce when intelligence gets cheap, through the RawThoughts newsletter.
 
-[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=post-agi-economics.org&utm_medium=referral&utm_campaign=rawthoughts-newsletter)
+[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=post-agi-economics.org&utm_medium=referral&utm_campaign=rawthoughts-newsletter&utm_content=newsletter-about)
