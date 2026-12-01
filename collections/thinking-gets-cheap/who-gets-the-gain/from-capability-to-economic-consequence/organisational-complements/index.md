@@ -18,7 +18,7 @@ That hypothetical queue makes the organisation around a tool visible. Better sou
 
 If the faster draft creates more discrepancies for reviewers, total work may even grow. The saving changes one stage while reconciliation or approval still limits the system. Removing that limit may require better source data, fewer handoffs, a revised approval rule or an accountable owner for exceptions. Managerial attention, training time and trust become inputs to the improvement, alongside the software. Multiplying the drafting saving by the number of workers would miss both those costs and the remaining queue.
 
-Put the illustrative stages on the same clock, using an eight-hour working day:
+Put the stages on the same clock, using an eight-hour working day:
 
 | Stage | Earlier process | Faster drafting only | Drafting plus redesigned handoff |
 | --- | --: | --: | --: |
@@ -29,7 +29,7 @@ Put the illustrative stages on the same clock, using an eight-hour working day:
 | Elapsed working time | 68 hours | 56 hours | 18 hours |
 | Active work across these stages | 28 hours | 16 hours | 10 hours |
 
-These are designed process times, not observations. The middle column assumes a faster draft requires two extra review hours. The last assumes input quality and the review handoff also improve. It does not credit all fifty saved elapsed hours to the drafting tool. Review-slot capacity and reconciliation have changed too.
+The middle column assumes a faster draft needs two extra review hours. The last assumes input quality and the review handoff also improve. It does not credit all fifty saved elapsed hours to the drafting tool. Review-slot capacity and reconciliation have changed too.
 
 Elapsed time follows when a recipient can use the report. Active work follows labour consumed by these stages. A shorter queue can matter greatly to the recipient without saving an equal number of worker-hours. Conversely, released labour may not increase output while demand or another stage remains fixed.
 
@@ -43,7 +43,7 @@ Elapsed time follows when a recipient can use the report. Active work follows la
 
 ## Readiness also selects who adopts
 
-A capable firm may adopt first because it already has useful data, skilled staff and the ability to redesign a process. Comparing adopters with non-adopters can then mix the effect of the tool with the effect of that pre-existing capacity. The Danish adoption study by [Pulito and coauthors](https://docs.iza.org/dp18515.pdf) finds strong associations with firm capacity and workforce readiness. The result motivates this selection concern; it does not prove that every adopter's productivity gain is caused by those characteristics.
+A capable firm may adopt first because it already has useful data, skilled staff and the ability to redesign a process. Comparing adopters with non-adopters can then mix the effect of the tool with the effect of that pre-existing capacity. The Danish adoption study by [Pulito and coauthors](https://docs.iza.org/dp18515.pdf) finds strong associations with firm capacity and workforce readiness. That result is why selection is a concern here; it does not prove that every adopter's productivity gain is caused by those characteristics.
 
 A credible test may use a rollout, a suitable instrument or a comparison with defensible pre-trends. It also has to ask what the treatment contains. A “tool rollout” accompanied by process redesign estimates a package, not necessarily the isolated model.
 
@@ -57,7 +57,7 @@ A small team can resolve exceptions informally. A large deployment may need cons
 
 ## Complements and their payoff
 
-The complement hypothesis becomes specific when improved data or coordination changes the measured result under a credible comparison. It weakens when checking consumes the saving, redesigned processes yield no material gain, or demand does not value the additional output. [The production relation](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/capital-theory/) locates the limiting input, while changes in [workers' hours, employment and pay](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/labor-economics/) reveal how the resulting reorganisation reaches them. The same process improvement can support more output or fewer hours, depending on demand and how the work is arranged.
+The idea that the gain depends on these complements becomes specific when better data or coordination changes the measured result in a credible comparison. It weakens when checking consumes the saving, redesigned processes yield no material gain, or demand does not value the additional output. [The production relation](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/capital-theory/) locates the limiting input, while changes in [workers' hours, employment and pay](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/labor-economics/) reveal how the resulting reorganisation reaches them. The same process improvement can support more output or fewer hours, depending on demand and how the work is arranged.
 
 The organisation is doing more than installing a component. It is deciding how the component fits into work, what other work becomes necessary and whether the combined process earns its cost. That is where a local capability becomes an economic change.
 

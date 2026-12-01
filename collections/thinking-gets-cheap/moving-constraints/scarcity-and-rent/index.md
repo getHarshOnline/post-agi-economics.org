@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # Who captures value when the bottleneck moves?
 
-When one input becomes cheap, the remaining scarce inputs acquire more importance in production. Turning that importance into income requires control over access, a way to charge and a surplus after supply costs. A production constraint, a rent-bearing asset and a financial claim therefore describe different parts of the path from useful input to economic return.
+When one input becomes cheap, the inputs that stay scarce matter more to production. Turning that importance into income takes three more things: control over access, a way to charge and something left over after the cost of supply. A production constraint, a rent-bearing asset and a financial claim therefore describe different parts of the path from useful input to economic return.
 
 <a id="the-necessary-input-may-have-little-pricing-power"></a>
 
@@ -23,7 +23,7 @@ A small cash-flow comparison makes the difference tangible. In both arrangements
 | Interchangeable suppliers | 10 | 8 | 2 | 30 |
 | Exclusive access contract | 30 | 8 | 22 | 10 |
 
-The amounts illustrate two stipulated contracts, not estimates or an explanation of how market prices settle. Total residual across the supplier and the operator remains 32. The contractual price moves twenty of it from the service operator to the connection supplier.
+Both contracts are invented for the comparison, and how the price gets settled comes later on this page. Total residual across the supplier and the operator remains 32. The contractual price moves twenty of it from the service operator to the connection supplier.
 
 A larger residual is not automatically economic rent. Some of it may compensate capital, risk or an omitted cost. Likewise, an exclusive contract does not justify any arbitrary price: customers can reduce demand, reorganise the service or find another way to meet their need. Those alternatives decide whether the arrangement survives.
 
@@ -35,7 +35,7 @@ Nothing in that interval explains which price is agreed. Competing equivalent su
 
 ## Follow the right, not merely the asset
 
-Owning a piece of equipment, operating it, holding a contract for its output and owning a company that supplies it confer different claims. A contract can reserve capacity without granting a right to all future scarcity income. A provider can control an interface while licensing the underlying asset from someone else. These distinctions matter when a capability improvement changes demand. Who can raise the price? Who bears expansion cost? Who can substitute? Who has promised a fixed service level? Which party receives the saving? The same technical bottleneck can support different incidence under different contracts. Describing an industry's “winners” without those relationships risks attaching the benefit to the most visible name rather than its recipient.
+Owning a piece of equipment, operating it, holding a contract for its output and owning a company that supplies it confer different claims. A contract can reserve capacity without granting a right to all future scarcity income. A provider can control an interface while licensing the underlying asset from someone else. These distinctions matter when a capability improvement changes demand. Who can raise the price? Who bears expansion cost? Who can substitute? Who has promised a fixed service level? Which party receives the saving? Under different contracts, the same technical bottleneck can leave its gains and costs with different people. Describing an industry's “winners” without those relationships risks attaching the benefit to the most visible name rather than its recipient.
 
 <a id="new-supply-can-remove-a-transitional-rent"></a>
 
@@ -47,7 +47,7 @@ A shortage can invite entry, expansion or substitution. Higher prices may financ
 
 ## Cheap capability can coexist with concentrated dependence
 
-A user may have access to inexpensive outputs while depending on a small set of providers. Low marginal cost and a competitive retail price do not establish a resilient supply arrangement. The [Financial Stability Board's 2024 AI assessment](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) identifies third-party dependence, provider concentration and correlated behaviour among financial-sector vulnerabilities. It does not prove that every AI market concentrates. It gives a concrete reason to examine shared infrastructure and failure channels separately from price. Open weights, portability or more providers could weaken a rent. Conversely, proprietary workflows or scarce access could preserve it even as a model's price falls. Both are countercases a serious claim has to face.
+A user may have access to inexpensive outputs while depending on a small set of providers. Low marginal cost and a competitive retail price do not establish a resilient supply arrangement. The [Financial Stability Board's 2024 AI assessment](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) identifies third-party dependence, provider concentration and correlated behaviour among financial-sector vulnerabilities. It does not prove that every AI market concentrates. It gives a concrete reason to examine shared infrastructure and the ways it can fail, market by market and separately from price. Open weights, portability or more providers could weaken a rent. Conversely, proprietary workflows or scarce access could preserve it even as a model's price falls. Both are countercases a serious claim has to face.
 
 <a id="the-duration-of-a-rent"></a>
 

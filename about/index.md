@@ -46,10 +46,18 @@ Ask what changes the answer.
 
 A workshop can gain many more plans while its machine time still limits production. In that case, the familiar relation can survive while the bottleneck moves. Two purchasing agents can spend the same amount yet select parts that no longer fit together. For that question, the account needs to retain who chose which part.
 
-These [worked comparisons](https://post-agi-economics.org/collections/thinking-gets-cheap/from-abundance-to-a-changed-description/transition-dynamics/) give the programme a practical test for richer models. Firm and household studies then ask which mechanisms occur outside the construction. [Models and measures](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/) keeps that observation question beside the economic one.
+These [worked comparisons](https://post-agi-economics.org/collections/thinking-gets-cheap/from-abundance-to-a-changed-description/transition-dynamics/) give the programme a practical test for when a model needs to be richer. Studies of firms and households then ask which of these mechanisms appear in real economies, beyond the constructed examples. [Models and measures](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/) keeps that question of what is observed beside the economic one.
 
 How much time does an economy have to adapt?
 
-[One Yardstick](https://post-agi-economics.org/one-yardstick/) connects the evaluation of agent execution to a proposed transition clock: how much time might an economy have to adapt, and what kind of economy would it become? That living thesis develops alongside the inquiry into moving constraints and rents. A capability becoming accessible, a firm changing its process and a household losing income are different transitions. Understanding their relationship is part of the work needed to connect a clock to the economy it describes.
+[One Yardstick](https://post-agi-economics.org/one-yardstick/) connects the evaluation of agent execution to a proposed transition clock: how much time might an economy have to adapt, and what kind of economy would it become? That living thesis develops alongside the inquiry into moving constraints and rents, the income a scarce input earns above what it costs to keep it supplied. A capability becoming accessible, a firm changing its process and a household losing income are different transitions, and understanding how they relate is part of connecting a clock to the economy it describes.
 
 Post-AGI Economics is a research programme within [RawThoughts](https://rawthoughts.in/) (on RawThoughts), with this independent publication. [Harsh Joshi](https://getharsh.in/about/) (on getHarsh) is its author; RawThoughts Enterprises Private Limited is its publisher.
+
+<a id="follow-post-agi-economics"></a>
+
+## Follow Post-AGI Economics.
+
+New work on what stays scarce when intelligence gets cheap, through the RawThoughts newsletter.
+
+[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=post-agi-economics.org&utm_medium=referral&utm_campaign=rawthoughts-newsletter)

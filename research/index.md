@@ -52,7 +52,7 @@ No. Capability, affordable access, reliable operation and institutional change m
 
 **When does the economic model need to change?**
 
-A model that represents plans and machine time can still work when machinery becomes the limit. New decision makers, ownership arrangements or relationships may require a different account. The question is which consequence the model must preserve. The [worked comparisons](https://post-agi-economics.org/collections/thinking-gets-cheap/from-abundance-to-a-changed-description/transition-dynamics/) show when to recalculate within a model and when to retain something it previously left out.
+A workshop can gain many more plans while its machine time still limits production. A model that represents plans and machine time can still work there: the familiar relation can survive while the bottleneck moves. New decision makers, ownership arrangements or relationships may require a different account. The question is which consequence the model must preserve. The [worked comparisons](https://post-agi-economics.org/collections/thinking-gets-cheap/from-abundance-to-a-changed-description/transition-dynamics/) show when to recalculate within a model and when to retain something it previously left out.
 
 **Why follow ownership and income alongside productivity?**
 

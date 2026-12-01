@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # What makes work executable?
 
-When a job has a measurable objective, a reliable way to judge the result and tools that can act, what still requires its executor to be human? The Agent Execution Hypothesis proposes that an artificial agent can, in principle, match or exceed human execution under the same inputs, tools and constraints. It is a claim to test, not a result obtained merely by specifying the task.
+When a job has a measurable objective, a reliable way to judge the result and tools that can act, what still requires its executor to be human? The Agent Execution Hypothesis proposes that an artificial agent can, in principle, match or exceed human execution under the same inputs, tools and constraints. It is a claim to test; specifying the task only makes the test possible.
 
 The economic stakes follow from that claim. If an agent can deliver the required quality at a lower complete cost, a firm has a reason to substitute it for some human work. If checking, integration or handling exceptions consumes the saving, cheaper model output need not make the job cheaper. And if substitution removes a worker’s income, the agent does not become the customer that worker was. Execution, its complementary work and the buyer belong in the same inquiry.
 
@@ -47,15 +47,15 @@ A record saying “supplier instruction changed” can justify asking for confir
 
 ## The objective meets the documents
 
-In this hypothetical workflow, a test can supply answers that the real process has to discover. If an evaluator learns which bank instruction was valid only after a payment, its feedback can classify the loss but cannot prevent it. Delayed consequences, partial information and a shifting case mix therefore belong inside the test. A system that handles ordinary invoices well may still need a different procedure for a rare, consequential exception. Abstention and escalation can be part of competent execution. The comparison should account for the time and work they require, rather than score every request for help as a failure or treat that help as free.
+In this hypothetical workflow, a test can supply the answers in advance; the real process has to discover them. If an evaluator learns which bank instruction was valid only after a payment, its feedback can classify the loss but cannot prevent it. Delayed consequences, partial information and a shifting case mix therefore belong inside the test. A system that handles ordinary invoices well may still need a different procedure for a rare, consequential exception. Abstention and escalation can be part of competent execution. The comparison should account for the time and work they require, rather than score every request for help as a failure or treat that help as free.
 
 <a id="the-same-task-under-the-same-conditions"></a>
 
 ## The same task under the same conditions
 
-Access changes what an executor can do. A human able to call a colleague has a different means of resolving an ambiguity from an agent limited to the supplied documents. An agent with additional records may perform better without having demonstrated superiority under identical inputs. A fair comparison specifies the task distribution, information, tools, time budget and permitted escalation. It also specifies which errors matter. Average accuracy can obscure a rare mistake whose loss dominates the value of many correctly handled cases.
+Access changes what an executor can do. A human able to call a colleague has a different means of resolving an ambiguity from an agent limited to the supplied documents, and an agent with additional records may perform better without having demonstrated superiority under identical inputs. A fair comparison specifies the task distribution, information, tools, time budget and permitted escalation. It also specifies which errors matter, because average accuracy can obscure a rare mistake whose loss dominates the value of many correctly handled cases.
 
-The configuration is part of the comparison. Recommending a payment, preparing it and releasing it involve different effects and responsibilities. An assistant can create value by improving preparation while a person retains approval. Autonomous execution requires its own performance and authority conditions.
+The configuration is part of the comparison, because recommending a payment, preparing it and releasing it involve different effects and responsibilities. An assistant can create value by improving preparation while a person retains approval; autonomous execution has to meet its own conditions of performance and authority.
 
 <a id="from-a-cheap-draft-to-completed-work"></a>
 
@@ -63,7 +63,7 @@ The configuration is part of the comparison. Recommending a payment, preparing i
 
 The full cost includes checking, retries, monitoring, integration, incident handling, human escalation and delay. Some costs are fixed and spread over more cases; others grow with complexity or consequence. The baseline is the existing process with its actual overhead and errors, not an imaginary flawless human. If preparation becomes faster but review takes longer, the net saving may be small. If routine work becomes easier and people can handle exceptions better, the gain may come through a changed allocation of work rather than replacement. What matters is accepted work at the required quality and risk. [Compare complete execution](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/) works through the preparation, review and correction costs for a hundred invoices.
 
-Authorisation determines which of those effects an actor may attempt. It is separate from measured performance. The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) addresses risk across development and use, making it a useful reference for this deployment boundary rather than a certification of any particular executor.
+Authorisation determines which of those effects an actor may attempt. It is separate from measured performance. The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) addresses risk across development and use, which makes it a useful reference for deciding what an executor may be authorised to do, and it certifies no particular executor.
 
 <a id="an-execution-claim-with-something-to-compare"></a>
 

@@ -4,7 +4,7 @@ Title: From capability to economic consequence
 
 An attractive result from one task can tempt us to jump straight to the future of work. The intervening questions determine whether the result travels: can it become dependable work in an organisation, what response does that work produce, and whose income or spending changes?
 
-The order begins with an execution comparison so that the supposed gain has a definite meaning. It then follows the surrounding organisation before examining labour, household resources and institutional arrangements. A later conclusion can depend on an earlier link being established, but it cannot be read off it. That is why a purchase response can be a real benefit while its labour and distributional consequences remain worth investigating.
+The order begins with an execution comparison so that the supposed gain has a definite meaning. It then follows the surrounding organisation before examining labour, household resources and institutional arrangements. A later step can depend on an earlier one being established, and it cannot be read off it. A purchase response can be a real benefit, and what it does to workers and who receives the income are separate questions.
 
 
 Reading path: [What breaks when thinking gets cheap](https://post-agi-economics.org/collections/thinking-gets-cheap/) > [Who gets the gain](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/) > [From capability to economic consequence](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/)

@@ -8,7 +8,7 @@ Title: One Yardstick
 
 “Agents don't buy jeans.” Better execution raises a question beyond what a machine can do: who can buy the result? One Yardstick connects a common measure of human and agent execution to the time available for an economy to adapt, and to the way its gains reach households.
 
-[One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) develops the full argument, from a common test of execution to the buyer question. It is a living thesis. The proposed transition clock and the inquiry into moving constraints and rents develop alongside each other. The clock has no empirical forecast yet. [A worked invoice comparison](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/) gives the first part of the argument something concrete to measure.
+[One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) develops the full argument, from a common test of execution to the buyer question. It is a living thesis, and its proposed transition clock has no empirical forecast yet. [A worked invoice comparison](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/) gives the first part of the argument something concrete to measure.
 
 <a id="from-useful-execution-to-economic-change"></a>
 
@@ -54,7 +54,7 @@ A trial can tell you whether an agent met the requirements for one job. It takes
 
 **What does the yardstick measure?**
 
-Execution of a defined task under common conditions: the usefulness of the result, consequential mistakes, human effort and complete operating cost. The evaluator must remain meaningful for the cases encountered. Defining a yardstick makes a capability test possible; it does not establish in advance who will perform better.
+Execution of a defined task under common conditions: the usefulness of the result, consequential mistakes, human effort and complete operating cost. The evaluator must remain meaningful for the cases encountered. Defining a yardstick makes a capability test possible, and the test decides who performs better.
 
 **Can an escalation count as useful work?**
 
@@ -70,4 +70,4 @@ Capability concerns whether the work can be done under the stated conditions. Ad
 
 **What is the transition clock for?**
 
-The clock asks how the surrounding economy changes, how long people have to adapt and which economy that change leads to, where the yardstick compares execution on one task. It proposes following economic regimes towards agent-dominant execution, distinguishing an economy whose households retain purchasing power from one whose buyers lose it. [The time between frontiers](https://post-agi-economics.org/blog/one-clock-many-frontiers/) explains what such a clock needs, and [A forecast meets its outcome](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/) shows how a dated forecast is scored against what happened. Beside the clock, the wider [Post-AGI Economics inquiry](https://post-agi-economics.org/about/) asks where constraints and rents move and how the arrangements around production change.
+The yardstick compares execution on one task. The clock asks how the surrounding economy changes, how long people have to adapt and which economy that change leads to. It proposes following economic regimes towards agent-dominant execution, distinguishing an economy whose households retain purchasing power from one whose buyers lose it. [The time between frontiers](https://post-agi-economics.org/blog/one-clock-many-frontiers/) explains what such a clock needs, and [A forecast meets its outcome](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/) shows how a dated forecast is scored against what happened. Beside the clock, the wider [Post-AGI Economics inquiry](https://post-agi-economics.org/about/) asks where constraints move, which scarce inputs then earn a rent (income above what it costs to keep them supplied) and how the arrangements around production change.

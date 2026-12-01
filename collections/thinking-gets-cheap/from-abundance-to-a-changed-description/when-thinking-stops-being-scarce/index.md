@@ -34,7 +34,7 @@ $$
 Y(C,P)=\frac{2CP}{C+P}.
 $$
 
-This constant-elasticity production function has equal weights and elasticity $1/2$. Choose units for the two inputs within this model: $C$ represents cognitive input and $P$ the particular complement being examined. Applying it to an industry would require defining and measuring those inputs.
+This constant-elasticity production function has equal weights and elasticity $1/2$. The units of $C$ and $P$ are whatever suits the example; applying the function to an industry would require defining and measuring both inputs.
 
 Hold $P$ fixed and increase $C$. Dividing the numerator and denominator by $C$ gives
 
@@ -50,7 +50,7 @@ $$
 \frac{\partial Y}{\partial P}=\frac{2C^2}{(C+P)^2}.
 $$
 
-As cognition becomes abundant, the marginal value of another unit of $C$ approaches zero. The marginal value of another unit of $P$ approaches two. This does not say that thinking is useless: without it the joint production fails. It says that the next unit of an already abundant input contributes less than the next unit of the scarce complement.
+As cognition becomes abundant, the marginal value of another unit of $C$ approaches zero. The marginal value of another unit of $P$ approaches two. Thinking stays essential, since without it nothing is produced. What falls is the value of the next unit of an input that is already abundant, set against the next unit of the scarce complement.
 
 Under competitive marginal-product payments, the complement's income share is
 
@@ -58,7 +58,7 @@ $$
 \frac{P\,\partial Y/\partial P}{Y}=\frac{C}{C+P}\longrightarrow 1.
 $$
 
-The production relation has not broken. It tells us where income moves under its assumptions. Ownership tells us who receives it. A different bargaining or payment rule would require a different calculation. [The workshop example](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/capital-theory/) follows the same shift with strict complements: once plans are plentiful, machine time limits the next job. Here the smooth production relation also lets us follow the marginal payments.
+The production relation has not broken. It tells us where income moves. Ownership tells us who receives it. A different bargaining or payment rule would require a different calculation. [The workshop example](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/capital-theory/) follows the same shift with strict complements: once plans are plentiful, machine time limits the next job. Here the smooth production relation also lets us follow the marginal payments.
 
 For $P=1$, the progression is:
 
@@ -72,7 +72,7 @@ At $C=1,3,9$, output is $1,3/2,9/5$; cognition's marginal value is $1/2,1/8,1/50
 
 Now hold the production model, quantities and payment rule fixed. Set $C=3$ and $P=1$. Output is $3/2$. The cognitive input receives $3/8$ and the complement receives $9/8$; together those payments exhaust the output.
 
-Suppose the recipient of the cognitive payment stays the same. Compare two possible owners of the complement. One household spends $3/4$ of the income it receives; the other spends $1/4$. Those spending fractions are stipulated for this example. They are not estimates of actual households, and the example does not yet explain saving, prices or a subsequent equilibrium.
+Suppose the recipient of the cognitive payment stays the same. Compare two possible owners of the complement. One household spends $3/4$ of the income it receives; the other spends $1/4$. Both spending fractions are made up for this example, and saving, prices and the equilibrium that follows are left out of it.
 
 Switching the recipient of the complement's payment changes consumption by
 
@@ -84,7 +84,7 @@ The inputs, output and total factor payments are identical in the two cases. An 
 
 This is a small version of the question studied in [Compression is a promise about questions](https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/) (on Causality). Two situations can look identical through one description and differ in a consequence we care about. Here ordinary ownership and consumption accounting supplies the repair.
 
-It does make the buyer question unavoidable for this comparison. More output and more household purchasing power are different claims. [Who gets to buy what machines produce?](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/productivity-and-purchasing-power/) follows the channels through which people might receive the gains: prices, wages, new work, ownership, transfers and public demand. A channel must be described and tested before its existence is treated as compensation for another channel's loss.
+In this comparison the buyer question becomes unavoidable. More output and more household purchasing power are different claims. [Who gets to buy what machines produce?](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/productivity-and-purchasing-power/) follows the channels through which people might receive the gains: prices, wages, new work, ownership, transfers and public demand. A channel must be described and tested before its existence is treated as compensation for another channel's loss.
 
 <a id="when-how-and-what-belong-together"></a>
 
@@ -94,7 +94,7 @@ A calculation at two values of $C$ leaves out the transition between them. Who i
 
 There is no single morning on which every task and institution becomes post-AGI. Capability, access, recurring use and institutional adaptation can cross their thresholds at different times. [One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) asks how comparable execution and a model of transition could make the time available to adapt measurable. That clock remains an instrument to develop and test. The inquiry here develops alongside it: where do constraints and income move, and which description keeps explaining the change?
 
-The history of media makes the interaction easier to see. [Radio became Spotify](https://rawthoughts.in/blog/radio-became-spotify/) (on RawThoughts) follows a need that persists while distribution, habits, measurements and businesses change around it. [A catalogue still needs an audience](https://post-agi-economics.org/blog/history-without-a-timetable/) asks which scarce resource earns income after copying becomes cheap. These histories supply mechanisms to investigate. They do not settle an AGI date or prove that the same ownership and demand arrangements will recur.
+The history of media makes the interaction easier to see. [Radio became Spotify](https://rawthoughts.in/blog/radio-became-spotify/) (on RawThoughts) follows a need that persists while distribution, habits, measurements and businesses change around it. [A catalogue still needs an audience](https://post-agi-economics.org/blog/history-without-a-timetable/) asks which scarce resource earns income after copying becomes cheap. These histories give the inquiry mechanisms to look for; the date of AGI, and whether the same ownership and demand arrangements will return, are separate questions.
 
 <a id="what-would-make-the-example-useful-outside-the-page"></a>
 

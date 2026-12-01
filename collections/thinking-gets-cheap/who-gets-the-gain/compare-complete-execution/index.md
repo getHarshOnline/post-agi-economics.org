@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # Compare complete execution
 
-You want to know whether an agent can prepare invoices for review more economically than a person. Count the whole job: the result, the mistakes, the review and the cost. [One Yardstick](https://post-agi-economics.org/one-yardstick/) develops that comparison between people and agents. Both need a task they can attempt under the same conditions. A measurable objective, a reliable evaluator and access to the right tools make a comparison possible; they do not tell you who will perform better.
+You want to know whether an agent can prepare invoices for review more economically than a person. Count the whole job: the result, the mistakes, the review and the cost. [One Yardstick](https://post-agi-economics.org/one-yardstick/) develops that comparison between people and agents. Both need a task they can attempt under the same conditions. A measurable objective, a reliable evaluator and access to the right tools make a comparison possible, and the trial itself shows who performs better on that work.
 
 <a id="the-same-task-can-call-for-different-actions"></a>
 
@@ -43,7 +43,7 @@ Agree on four parts of the comparison before the trial:
 - **Human effort:** how much review, correction and escalation remained?
 - **Total cost:** what did execution, supporting systems and human effort require?
 
-A correct escalation is useful work. A quick proposal can still be wrong. The evaluator must remain reliable on the cases the executor will actually encounter, including difficult exceptions. [What makes work executable?](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/evaluation-and-execution/) explains that distinction.
+A correct escalation is useful work. A quick proposal can still be wrong. The evaluator must remain reliable on the cases the executor will actually encounter, including difficult exceptions. [What makes work executable?](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/evaluation-and-execution/) explains how an evaluator tells the outcome you value from a convenient proxy for it.
 
 <a id="count-the-work-needed-to-reach-an-accepted-result"></a>
 
@@ -81,7 +81,7 @@ One Yardstick proposes a transition clock for the economy. Testing that ambition
 
 Cheaper execution does not settle who can buy the output. An agent does not need the income with which a displaced worker bought a service. Follow the production gain into prices, wages, ownership and public arrangements to understand how it changes [a household's available resources](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/productivity-and-purchasing-power/).
 
-The broader [Post-AGI Economics inquiry](https://post-agi-economics.org/collections/thinking-gets-cheap/) studies those frontiers, moving constraints and income arrangements alongside the clock. Comparing one task contributes evidence about execution. Linking it to an economic transition requires an account of adoption, the work around the tool and where the income goes.
+The broader [Post-AGI Economics inquiry](https://post-agi-economics.org/collections/thinking-gets-cheap/) studies those frontiers, moving constraints and income arrangements alongside the clock. Comparing one task tells you something about execution; linking it to an economic transition takes an account of adoption, the work around the tool and where the income goes.
 
 
 Reading path: [What breaks when thinking gets cheap](https://post-agi-economics.org/collections/thinking-gets-cheap/) > [Who gets the gain](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/) > [Compare complete execution](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/)

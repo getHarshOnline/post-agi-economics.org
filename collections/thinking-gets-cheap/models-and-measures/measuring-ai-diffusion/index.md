@@ -22,7 +22,7 @@ The US Census Bureau made this change in its Business Trends and Outlook Survey 
 
 ## A firm is not a unit of work
 
-Suppose, hypothetically, ten small firms each use one assistant occasionally and one large firm delegates a substantial recurring workflow. A firm-count adoption rate treats each adopter as one. A worker-weighted rate, a task-time rate and a value-added rate can tell different stories. None is inherently the correct rate for every question. Firm counts describe diffusion across firms. Worker weights describe reach across people. A task denominator can describe coverage of work, but requires a definition of tasks and a treatment of assistance versus autonomy. Value weights ask a different question again. A number cannot become the automation share in a production model merely because it is the only frequent series available.
+Suppose, hypothetically, ten small firms each use one assistant occasionally and one large firm delegates a substantial recurring workflow. A firm-count adoption rate treats each adopter as one. A worker-weighted rate, a task-time rate and a value-added rate can tell different stories. Each rate answers its own question: a firm count says how far use has spread across firms, and a worker weight says how many people it reaches. A task denominator can describe coverage of work, but requires a definition of tasks and a treatment of assistance versus autonomy. Value weights ask a different question again. A number cannot become the automation share in a production model merely because it is the only frequent series available.
 
 Consider a small constructed survey, separate from the Census observations. All ten responding firms remain unchanged between two questionnaires:
 
@@ -47,13 +47,13 @@ An executive's plan to adopt is not observed adoption. Access to a tool does not
 
 Firms that adopt may already have better data, more skilled workers or stronger demand. Workers using a tool may be those most able to benefit from it. The difference between users and non-users then includes more than the tool. A survey can describe that selection. It cannot automatically remove it. A causal comparison needs a design whose assumptions address why adoption occurred, alongside a clear definition of the treatment and outcome.
 
-The same caution applies to task exposure. An occupation-level score crosswalked to an industry is several steps away from observed autonomous work in a particular firm. It may be informative, but its grain and intended use should remain visible.
+Task exposure scores need the same care. A score built for an occupation and then mapped onto an industry sits several steps away from autonomous work actually observed in a particular firm. It may be informative, and the reader should be able to see what level it was measured at and what it was built to answer.
 
 <a id="keeping-a-series-comparable-as-use-changes"></a>
 
 ## Keeping a series comparable as use changes
 
-A consistent series can follow a local frontier: a defined kind of use among a stated population over time. A survey showing widespread assistance answers a useful question while leaving the coverage of autonomous execution open. Preserving both conclusions makes the evidence available to [the worker-outcome inquiry](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/labor-economics/) without turning use into an employment effect. [A local clock](https://post-agi-economics.org/blog/one-clock-many-frontiers/) likewise needs a frontier observed consistently enough to time. Definitions and denominators determine which movement the series can describe. They are part of the economic account, not footnotes beneath its headline number.
+A consistent series can follow a local frontier: a defined kind of use among a stated population over time. A survey showing widespread assistance tells us how far assistance has spread; how much work AI carries out on its own is a separate count. Keeping the two apart lets [the worker-outcome inquiry](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/labor-economics/) use the survey as a measure of use and look elsewhere for its effect on employment. [A local clock](https://post-agi-economics.org/blog/one-clock-many-frontiers/) likewise needs a frontier observed consistently enough to time. Definitions and denominators determine which movement the series can describe. They are part of the economic account, not footnotes beneath its headline number.
 
 1. 
    

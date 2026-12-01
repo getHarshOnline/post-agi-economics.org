@@ -16,7 +16,9 @@ This deliberately hypothetical picture is a way into the economics of cheaper co
 
 ## A workshop limited by planning and by machine time
 
-Give each completed job one unit of planning and one unit of machine time. The workshop's capacity is then the smaller of its planning capacity and machine capacity. With five planning units and ten machine units, it can complete five jobs. Raising planning to twenty permits ten, not twenty. The same relation describes both cases. At first an extra planning unit can help; once the machine is full, more planning cannot increase output unless it improves the process or frees machine time. A falling price of planning does not erase the machine constraint. This is a model of strict complements, not an estimate of an industry. Real production may allow substitution, alternative techniques or quality changes. A planning improvement might reduce the machine time each job needs, changing a coefficient rather than simply increasing one input. The mechanism has to identify which of these claims it makes.
+Give each completed job one unit of planning and one unit of machine time. The workshop's capacity is then the smaller of its planning capacity and machine capacity. With five planning units and ten machine units, it can complete five jobs. Raising planning to twenty permits ten, not twenty. The same relation describes both cases. At first an extra planning unit can help; once the machine is full, more planning cannot increase output unless it improves the process or frees machine time. A falling price of planning does not erase the machine constraint.
+
+This is a model of strict complements. Real production can allow substitution, other techniques or changes in quality. A planning improvement might reduce the machine time each job needs, changing a coefficient rather than simply increasing one input. The mechanism has to identify which of these claims it makes.
 
 With planning capacity $a$, machine capacity $m$ and one unit of each per job, the relation is:
 
@@ -30,7 +32,7 @@ $$
 | 10 | 10 | 10 | 0 |
 | 20 | 10 | 10 | 0 |
 
-At the corner $a=m$, adding only a plan leaves output unchanged; adding one unit of both inputs permits another job. This is why a single smooth marginal-product story needs care at the crossing.
+At the corner $a=m$, adding only a plan leaves output unchanged; adding one unit of both inputs permits another job. The extra output from one more plan, its marginal product, drops from one job to nothing at the crossing, so an account that assumes it changes smoothly needs care there.
 
 After planning reaches twenty, raising machine capacity from ten to eleven adds one possible job. The production value of that increment depends on the job's value and on whether anyone wants it. The relation locates a feasible improvement; it does not fix a supplier's price or establish a profitable investment.
 
@@ -46,15 +48,19 @@ Where tasks are substitutes, an organisation may replace expensive work with che
 
 ## The constraint can move more than once
 
-Increasing machine capacity may reveal a shortage of operators. Training operators may reveal weak demand. Growing demand may reveal scarce working capital. A static ranking of “the AI bottlenecks” misses this sequence. That also explains why a temporary complement need not be a durable winner. A firm can command a high price while supply is scarce and lose that margin after entry. Integration work can be essential during a transition and become routine later. A component's present importance does not establish its long-run bargaining position. The horizon changes the available alternatives. What binds during a pilot may differ from what binds at scale, after investment, entry or a redesigned process makes another input available. A scenario needs those adjustment times alongside its present capacities.
+Increasing machine capacity may reveal a shortage of operators. Training operators may reveal weak demand. Growing demand may reveal scarce working capital. A static ranking of “the AI bottlenecks” misses this sequence.
+
+That also explains why a temporary complement need not be a durable winner. A firm can command a high price while supply is scarce and lose that margin after entry. Integration work can be essential during a transition and become routine later. A component's present importance does not establish its long-run bargaining position.
+
+The horizon changes the available alternatives. What binds during a pilot may differ from what binds at scale, after investment, entry or a redesigned process makes another input available. A scenario needs those adjustment times alongside its present capacities.
 
 <a id="scarcity-rent-and-return-are-three-questions"></a>
 
 ## Scarcity, rent and return are three questions
 
-A scarce resource has a marginal value within a production problem. Its owner captures a rent only if contracts, competition and access allow that value to become income. An investor earns a return only after the price paid and the available claim on that income are considered. An essential network might be competitively priced or regulated. A supplier might spend its additional revenue expanding capacity. A customer may own the complementary asset and retain most of the saving. Saying “this input is necessary” resolves none of those cases.
+A scarce resource has a marginal value within a production problem. Its owner captures a rent, income above what it costs to keep the input supplied, only if contracts, competition and access allow that value to become income. An investor earns a return only after the price paid and the available claim on that income are considered. An essential network might be competitively priced or regulated. A supplier might spend its additional revenue expanding capacity. A customer may own the complementary asset and retain most of the saving. Saying “this input is necessary” resolves none of those cases.
 
-The workshop's limiting input moves within the same production relation. If the question turns to [who owns the machines and receives their income](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/scarcity-and-rent/), or how separately delegated purchases fit together, that relation alone no longer answers it. The model's purpose determines [which change matters](https://post-agi-economics.org/collections/thinking-gets-cheap/from-abundance-to-a-changed-description/transition-dynamics/): adding planning capacity calls for a new solution, while asking about income claims or coordinated decisions calls for the relationships that make those consequences intelligible.
+The workshop's limiting input moves within the same production relation. If the question turns to [who owns the machines and receives their income](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/scarcity-and-rent/), or how separately delegated purchases fit together, that relation alone no longer answers it. What the model is for decides [which change matters](https://post-agi-economics.org/collections/thinking-gets-cheap/from-abundance-to-a-changed-description/transition-dynamics/): more planning capacity only needs the same model worked out again, while a question about who receives the income, or how those purchases fit together, needs a model that includes those people and the ties between them.
 
 
 Reading path: [What breaks when thinking gets cheap](https://post-agi-economics.org/collections/thinking-gets-cheap/) > [Where the constraint moves](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/) > [After the planning bottleneck](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/capital-theory/)

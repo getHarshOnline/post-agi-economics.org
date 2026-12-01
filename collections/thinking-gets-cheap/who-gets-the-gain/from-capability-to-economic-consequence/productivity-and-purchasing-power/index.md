@@ -30,7 +30,7 @@ $$
 \text{room after purchase}=Y-F-B.
 $$
 
-The illustration does not say prices or obligations remain fixed in an actual transition. It makes those assumptions visible. Another household may own an asset whose income rises or receive a transfer; the identical service-price reduction then meets a different budget.
+Beyond that one price cut, the illustration holds prices and obligations fixed so that you can see what those assumptions do, without saying they stay fixed in an actual transition. Another household may own an asset whose income rises or receive a transfer; the identical service-price reduction then meets a different budget.
 
 The distribution can disappear even when an aggregate account balances. Extend the example to two identical households, each initially earning 100 with commitments of 60 and a basket costing 40. After the change, let the first earn 80 and the second 120, with both baskets now costing 32. Total income remains 200; buying both baskets now costs 64 rather than 80. The aggregate has 16 units to spare after commitments and those purchases. Yet the first household is short by 12 while the second has 28 left. That surplus does not reach the first household merely because it exists in the total. A transfer, shared ownership or another income channel would be an additional arrangement, with its own conditions.
 
@@ -48,7 +48,7 @@ Nor is consumer demand the only source of demand. Investment, public spending an
 
 Suppose households consume 80 while total output is 100. If household consumption stays at 80 and output rises to 120, consumption's share falls from 80 percent to about 67 percent. That falling share alone does not establish that households became poorer. The reverse trap is to protect a share without specifying the level, prices or distribution. An unchanged aggregate share can coexist with losses concentrated among particular households.
 
-An income floor must therefore say what it protects: nominal resources, a purchasing-power standard, essential consumption, or a share of income or output. These are different objectives. It must also say how it is funded and how prices, taxes, output and recipients respond. A formula that drops capital income or treats output as fixed has chosen its assumptions, not solved every possible economy. The buyer-rich and buyer-thin outcomes in [One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) describe different distributional possibilities under those conditions. Comparing them requires a stated consumption standard, income channels and price response, rather than treating a change in output share as a conclusion about household welfare.
+An income floor must therefore say what it protects: nominal resources, a purchasing-power standard, essential consumption, or a share of income or output. These are different objectives. It must also say how it is funded and how prices, taxes, output and recipients respond. A formula that drops capital income or treats output as fixed has chosen its assumptions, not solved every possible economy. The buyer-rich and buyer-thin outcomes in [One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) are two of the ways the gains can end up distributed under those conditions. Comparing them takes a stated consumption standard, the income channels and the price response.
 
 <a id="demand-can-amplify-a-shock-but-the-chain-needs-evidence"></a>
 

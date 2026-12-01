@@ -20,7 +20,7 @@ The Red Pill scenario asks about a different economy: one where the thing we exc
 
 **Note**
 
-**This December 2023 thought experiment describes a possible future for transferable intelligence and the economy built around it, not a working market.**
+**A thought experiment from December 2023, about transferable intelligence and the economy that could grow around it.**
 
 <a id="still-early-still-closer-than-it-appears"></a>
 
@@ -30,7 +30,7 @@ My starting assumption is that AI is very early in its development: closer to th
 
 Gradually is the important word. It is also a dangerous comfort. Humans are not especially good at imagining a change that keeps accelerating. Objects in the mirror are closer than they appear.
 
-In [The ineffable geometry](https://causality.in/blog/the-ineffable-geometry/) (on Causality), I ask whether a richer language for causality could let us understand and localise intelligence inside a model. My ambition there is determinism: an account of why the result follows, beyond the statistical tools on which we currently rely. The continuation explores what such an unfamiliar description might demand of us. These are early mathematical hunches, not established methods for extracting a skill from a neural network.
+In [The ineffable geometry](https://causality.in/blog/the-ineffable-geometry/) (on Causality), I ask whether a richer language for causality could let us understand and localise intelligence inside a model. My ambition there is determinism, the holy grail: an account of why the result follows, beyond the statistical tools on which we currently rely. The continuation explores what such an unfamiliar description might demand of us. These are early mathematical hunches, not established methods for extracting a skill from a neural network.
 
 The part I want to carry into this argument is the possibility of transferring intelligence in pieces. Suppose we could identify a useful capability, extract it, preserve what makes it work and combine it with another. If that premise feels too abstract, read the geometry first and come back. It's in cyberspace now; the article is not going anywhere.
 
@@ -40,7 +40,7 @@ For this thought experiment, let's roll with it.
 
 ## Displaced into what?
 
-The big employment numbers make the stakes obvious and the answer no clearer. McKinsey's 2017 scenarios put 400–800 million people potentially displaced by automation and needing new jobs by 2030. Goldman Sachs's 2023 estimate concerned work equivalent to 300 million full-time jobs exposed to generative-AI automation. Those are different quantities, technologies and scenarios; neither number means that many people have already lost their jobs.<sup><a id="fnref-note-6a6f6273"></a>[1](#fn-note-6a6f6273)</sup>
+The big employment numbers make the stakes obvious and the answer no clearer. McKinsey's 2017 scenarios put 400–800 million people potentially displaced by automation and needing new jobs by 2030. Goldman Sachs's 2023 estimate concerned work equivalent to 300 million full-time jobs exposed to generative-AI automation. Those are different quantities, technologies and scenarios.<sup><a id="fnref-note-6a6f6273"></a>[1](#fn-note-6a6f6273)</sup>
 
 I am sceptical of the confidence with which such numbers travel. We can paint a number on the problem while disagreeing about what we are measuring, and a hundred things can change between a projection and its outcome. Even after specifying the measure properly, the question remains: displaced into what?
 
@@ -58,9 +58,9 @@ My bet is that AI becomes the cheaper, faster and more consistent way to do this
 
 Who ensures the system gives the output you actually need? It is not a deterministic machine that can simply promise the right answer. During the transition, the support staff perform quality assurance on the interaction between AI and customer. They identify the exception, correct the response and help contain operational knowledge in something the next interaction can use.
 
-The apple-support system for Indian bachelors gradually moves from human support towards an AI autopilot. In this scenario, the accumulating checks make the operation more consistent, reduce the disruption caused by staff turnover and preserve the boundaries around information. It becomes the obvious choice when the complete comparison works in its favour.
+The apple-support system for Indian bachelors gradually moves from human support towards an AI autopilot. In this scenario, as the checks accumulate and the operational knowledge settles into the system, all three problems start going away: the answers get consistent, staff turnover hurts less and the boundaries around information hold. It becomes the obvious choice once the complete comparison works in its favour.
 
-Think of the pursuit of a 99.99999% accuracy service-level agreement. Each extra nine can demand disproportionate work; “doubling the effort for the next nine” is my shorthand for that difficult tail, not a measured scaling law or an achieved guarantee. That work is the transition. Calling the system AI does not make the transition disappear.
+Think of the pursuit of a 99.99999% accuracy service-level agreement. You keep doubling the time and effort for every nine you cross (my shorthand for how hard each further nine gets, not a measured scaling law). That work is your transition period.
 
 <a id="then-sell-a-banana"></a>
 
@@ -76,7 +76,7 @@ This assumes we can separate what transfers from what does not. A banana has dif
 
 The Lego intelligence economy, if you will. Extend those two scenarios and start building your Lego land.
 
-[Some things never change](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/) (on DAO Studio) follows the practical problem inside that premise: what crosses from one setting to another, what must be adapted and how the recipient checks the result. A reusable description is a beginning; a capability that works in the receiving situation is the proposed good.
+[Some things never change](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/) (on DAO Studio) follows the practical problem inside that premise: what crosses from one setting to another, what must be adapted and how the recipient checks the result. A description you can reuse is a beginning; the thing this scenario proposes to exchange is a capability that works where it lands.
 
 <a id="a-different-unit-of-exchange"></a>
 
@@ -88,7 +88,7 @@ The people with the most relevant skills perform quality assurance and alignment
 
 This is why the token matters. When we describe distribution's skewed power law, we are looking at attention on the buying side: who can reach a customer, win trust and make an offer? The Red Pill changes what can be supplied. Instead of selling only an agency engagement or a product, someone contributes to a web of reusable intelligence, checked by people with specific skills.
 
-That would be a different economy of exchange. The valuable token would be intelligence itself. Calling it a token here means a proposed separable unit of capability; it does not establish that a blockchain token, a payment instrument or a market already makes that unit possible.
+That would be a different economy of exchange. The valuable token would be intelligence itself. By token I mean the separable unit of capability this scenario proposes, without claiming that a blockchain token, payment instrument or market already makes that unit possible.
 
 <a id="early-enough-to-build"></a>
 
@@ -98,15 +98,15 @@ If this is the direction of travel, it is not too late. It may be as early as it
 
 Think of businesses collecting data in the early 2000s and 2010s, before their analytical tools could make full use of it. Some of that accumulated history became useful when the tools improved. My suggestion follows the same pattern: build and retain operational intelligence while we work out how to make it transferable. Know what the operation does, where it fails, what the skilled person notices and what makes a result acceptable.
 
-In this scenario, the more specific and separable the useful piece, the sooner someone else can adopt it. A capability that solves an identifiable problem has a place in a network of intelligence. That is what I imagine becoming practical AI for everyone. It is a hypothesis about adoption, not a guarantee that narrowness by itself creates demand or income.
+In this scenario, the more specific and separable the useful piece, the sooner someone else can adopt it. A capability that solves an identifiable problem has a place in a network of intelligence. That is what I imagine becoming practical AI for everyone. It is my hypothesis about adoption, and narrowness by itself guarantees no demand or income.
 
 I'll admit it sounds like a fairy tale: free markets and human alignment magically cooperate, freeing us from the shackles of whatever, blah blah blah. There is a lot of work between the premise and that world. We still have to make the pieces transferable, make the quality assurance meaningful and make the exchange reward the people doing it.
+
+The later [Cheap copies, scarce attention](https://post-agi-economics.org/blog/cheap-copies-scarce-attention/) follows the market for easier production and harder selection. [One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) turns to a testable comparison of human and agent execution, and asks who can buy what the resulting economy produces. Those are ways to work on the questions this scenario opens.
 
 But hey, it beats the Blue Pill scenario anyway.
 
 Just remember: objects in the mirror are closer than they appear.
-
-The later [Cheap copies, scarce attention](https://post-agi-economics.org/blog/cheap-copies-scarce-attention/) follows the market for easier production and harder selection. [One Yardstick, One Clock](https://post-agi-economics.org/blog/one-yardstick-one-clock/) turns to a testable comparison of human and agent execution, and asks who can buy what the resulting economy produces. Those are ways to work on the questions this scenario opens.
 
 1. 
    

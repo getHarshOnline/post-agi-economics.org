@@ -24,7 +24,7 @@ The yardstick judges execution against a measurable value function, a valid eval
 
 ## The annoying part nobody wants to hear
 
-My starting claim is that many apparent intelligence failures are failures to instrument the work. The value is vague, nobody can reliably judge the result, or the system has no means to act on its answer. A more capable model can still fail in that arrangement. The July 2025 Project NANDA report gave this problem a memorable headline about unsuccessful enterprise AI, but its findings about integration and learning do not establish a universal failure rate or prove my execution hypothesis.<sup><a id="fnref-note-6e616e6461"></a>[1](#fn-note-6e616e6461)</sup>
+My starting claim is that many apparent intelligence failures are failures to instrument the work. The value is vague, nobody can reliably judge the result, or the system has no means to act on its answer. A more capable model can still fail in that arrangement. The July 2025 Project NANDA report gave this problem its memorable “95 percent” headline about unsuccessful enterprise AI. Its findings about integration and learning give no universal failure rate, and they don't prove my execution hypothesis.<sup><a id="fnref-note-6e616e6461"></a>[1](#fn-note-6e616e6461)</sup>
 
 Take the invoice comparison used below. An assistant can produce a polished payment proposal while missing a discrepancy between the invoice and the authorised order. If the evaluator counts “proposal produced” as “case correctly resolved”, it rewards the appearance of completion. A warranted escalation and a correct proposal need to remain distinguishable from an unauthorised payment. Repairing that measurement makes the capability question answerable; it does not decide the question in the model's favour.
 
@@ -40,9 +40,9 @@ That leaves the Agent Execution Hypothesis:
 
 *If a workflow has a measurable value function, a valid evaluator for that value and actual actuators or permissions, an artificial agent can, in principle, match or exceed human execution under the same inputs, tools and constraints.*
 
-This is a conjecture. Its prerequisites make the comparison possible; they do not prove the conclusion. A working test must name the agent class, human comparison, cases, resources and time available. If the evaluator cannot distinguish a useful result from a bad one, the attempt has not established an executable comparison. If the evaluator works and a candidate falls short, that is a result about the candidate tested. Neither outcome can be dismissed by quietly changing the task.
+This is a conjecture. Its prerequisites make the comparison possible, and a test decides the conclusion. A working test must name the agent class, human comparison, cases, resources and time available. If the evaluator cannot distinguish a useful result from a bad one, the attempt has not established an executable comparison. If the evaluator works and a candidate falls short, that is a result about the candidate tested. Neither outcome can be dismissed by quietly changing the task.
 
-The hypothesis does not wave away tacit skill. If the know-how is in the wrists, its contribution has to become observable in the evaluation. Preferences or inverse reinforcement learning may help in a particular case, but they need validation too. If a valid evaluator cannot be built within the stated limits, the hypothesis does not apply to that attempt yet. Calling a skill unmeasurable and calling it absent are very different things.
+The hypothesis does not wave away tacit skill. If the know-how is in the wrists, its contribution has to become observable in the evaluation. Preference learning or inverse reinforcement learning may measure that contribution indirectly in a particular case, and that measurement needs validating too. If a valid evaluator cannot be built within the stated limits, the hypothesis does not apply to that attempt yet. Calling a skill unmeasurable and calling it absent are very different things.
 
 [An invoice comparison](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/) puts the distinction into ordinary work. Preparing a correct proposal and escalating an unresolved discrepancy can both be useful outcomes. Releasing money is another action with its own authority. The complete comparison counts review and correction, not just the speed of the first answer.
 
@@ -76,21 +76,19 @@ The order matters. Freezing today's transition matrix answers “what if today's
 
 If the regimes are unobserved, a hidden-state model could estimate them from signals rather than assigning confident labels by hand. That introduces fitting, state-selection and identification questions before a forecast can be trusted.<sup><a id="fnref-note-68616d696c746f6e"></a>[3](#fn-note-68616d696c746f6e)</sup>
 
-And a forecast has to meet its outcome. Issue it with the information available at a stated date, keep its original target and compare it with a credible baseline. Proper scoring rules such as Brier and logarithmic scores make confidence consequential. If the forecast underperforms, record the failure and revise under a new plan; don't rewrite the old forecast. [A forecast meets its outcome](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/) shows how that comparison works.
+And a forecast has to meet its outcome. Issue it with the information available on a stated date and compare it with a credible baseline for the same event, issue date and forecast horizon. Fix the target, signals, fitting method, baseline, scoring and revision rules before seeing the data you will score. Use a proper scoring rule so it pays to report the probabilities you actually believe. Keep the original target, forecast and result, including a loss, and put any change in method in a new plan for future forecasts. [A forecast meets its outcome](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/) puts numbers to the comparison.
 
-The pre-analysis plan belongs before that outcome: lock the signals, target, fitting choices, baselines and rules for revision so the answer cannot choose its own test afterwards. A Diebold–Mariano comparison can test the average loss difference between two forecast series under its assumptions, with dependence and sample size handled explicitly.<sup><a id="fnref-note-646d"></a>[4](#fn-note-646d)</sup> It is a comparison of forecasts, not an automatic verdict that one economic theory is true.
-
-There is also a reflexivity problem. A published clock can change the investment, policy or behaviour it tries to forecast. The protocol therefore includes disclosure and update rules, an embargo on parameter changes, and monitoring of how the forecast is used.
+Publishing a clock can change the investment, policy or behaviour it tries to forecast. Say how the clock will be published and updated, set a period during which its parameters stay fixed, and watch how people use it.
 
 <a id="but-innovation-but-reasoning-but-agi"></a>
 
 ## “But innovation\! But reasoning\! But AGI\!”
 
-Machine novelty is possible without settling the question of sentience. AlphaGo's unfamiliar strategies gave human Go players something new to study.<sup><a id="fnref-note-616c706861676f"></a>[5](#fn-note-616c706861676f)</sup> Search can surprise us. Whether another system can make a useful novel contribution in another domain remains something to test, not a reason to exclude it by definition.
+Machine novelty is possible without settling the question of sentience. AlphaGo's unfamiliar strategies gave human Go players something new to study.<sup><a id="fnref-note-616c706861676f"></a>[4](#fn-note-616c706861676f)</sup> Search can surprise us. Whether another system can make a useful novel contribution in another domain remains something to test, not a reason to exclude it by definition.
 
 “AI needs prompts” also confuses an interface with a system. A programme can respond to a feed, webhook or market signal without somebody typing into a chat window. The useful question is what it can observe, how its response is judged and what it can actually do. A familiar textbox tells us little about that whole arrangement.
 
-Automated research could accelerate the change. The possibility of AI systems helping build more capable AI is central to Aschenbrenner's *Situational Awareness* argument.<sup><a id="fnref-note-616363656c65726174696f6e"></a>[6](#fn-note-616363656c65726174696f6e)</sup> It belongs here as a possible influence on the transition, not a guaranteed timetable. A clock would need to measure the contribution rather than borrow the confidence of the story.
+Automated research could accelerate the change. The possibility of AI systems helping build more capable AI is central to Aschenbrenner's *Situational Awareness* argument.<sup><a id="fnref-note-616363656c65726174696f6e"></a>[5](#fn-note-616363656c65726174696f6e)</sup> It belongs here as a possible influence on the transition, not a guaranteed timetable. A clock would need to measure the contribution rather than borrow the confidence of the story.
 
 <a id="agents-still-don-t-buy-jeans"></a>
 
@@ -102,7 +100,7 @@ The buyer question is not answered by counting jobs alone. Lower prices, new wor
 
 Governance decides the objective and the arrangements around the surplus. The clock asks how much time there may be to adapt them. It cannot establish a universal closing window by declaration. That needs a defined intervention, its lead time, a constraint that really becomes binding and evidence about when it does.
 
-The fuller Post-AGI Economics inquiry develops alongside this clock. As cognition becomes cheaper, which other inputs become scarce? Who owns them? When does a familiar economic model still work, and when has it omitted the relation needed to understand the result? These questions refine the thesis without making its concern with time disappear.
+The fuller Post-AGI Economics inquiry develops alongside this clock. As cognition becomes cheaper, which other inputs become scarce? Who owns them? When does a familiar economic model still work, and when has it omitted the relation needed to understand the result? These questions refine the thesis, and it keeps its concern with time.
 
 <a id="if-you-build-build-like-this"></a>
 
@@ -110,11 +108,11 @@ The fuller Post-AGI Economics inquiry develops alongside this clock. As cognitio
 
 My engineering scars are why I keep coming back to evaluations as acceptance tests. Start with the value, the evaluator and the permitted actions. Check whether an existing capability can do the job before deciding to build one. Assume integration is the real boss level: the good answer still needs the right data, a dependable handoff and a way to recover when something fails.
 
-The yardstick also needs a way to lose. Evaluator failure under the declared budget challenges whether the workflow can be instrumented. A named agent's shortfall challenges that execution claim. Persistent human–agent complementarity challenges a simple replacement story. An outcome that improves the metric while missing its purpose challenges the evaluator. Forecast underperformance challenges the clock. These are different failures, and they point to different work.
+The yardstick also needs a way to lose. If the evaluator fails within the declared budget, that challenges whether the workflow can be instrumented. If a named agent falls short, that challenges the execution claim for that agent. If people and agents keep doing better together than either does alone, that persistent complementarity challenges a simple replacement story. If the metric improves while its purpose is missed, that challenges the evaluator. If the forecast underperforms, that challenges the clock. These are different failures, and they point to different work.
 
 If you think the yardstick is wrong, propose a better value, evaluator and action specification. If you think the clock is wrong, compare its dated forecast with a better one when there is a forecast to test. Either way, we learn something more useful than another argument about a date.
 
-For the capability question, [Beyond the Mirage](https://causality.in/blog/beyond-the-mirage/) (on Causality) proposes separate measures of causal understanding and agency. [Bubble or bridge?](https://rawthoughts.in/collections/ideas/india-ai/testing-indias-ai-crossing/bubble-or-bridge/) (on RawThoughts) takes the execution and complementarity questions into India's AI moment. [The Red Pill](https://post-agi-economics.org/blog/the-red-pill/) asks whether transferable intelligence could become a new unit of exchange; [Cheap copies, scarce attention](https://post-agi-economics.org/blog/cheap-copies-scarce-attention/) follows the constraints around easier production. These are connected questions; a good answer to one does not remove the need to test the others.
+For the capability question, [Beyond the Mirage](https://causality.in/blog/beyond-the-mirage/) (on Causality) proposes separate measures of causal understanding and agency. [Bubble or bridge?](https://rawthoughts.in/collections/ideas/india-ai/testing-indias-ai-crossing/bubble-or-bridge/) (on RawThoughts) takes the execution and complementarity questions into India's AI moment. [The Red Pill](https://post-agi-economics.org/blog/the-red-pill/) asks whether transferable intelligence could become a new unit of exchange; [Cheap copies, scarce attention](https://post-agi-economics.org/blog/cheap-copies-scarce-attention/) follows the constraints around easier production. These are connected questions, and each one needs its own test.
 
 Pick a yardstick you can measure. Wire an evaluator you can trust. Give it actuators that actually do things. Then follow the result far enough to find out who gets paid, who gets to buy and how much time they have to adjust. The jeans still need a customer.
 
@@ -138,17 +136,11 @@ Pick a yardstick you can measure. Wire an evaluator you can trust. Give it actua
 
 4. 
    
-   <a id="fn-note-646d"></a>
-   
-   Diebold and Mariano, [Comparing Predictive Accuracy](https://www.nber.org/system/files/working_papers/t0169/t0169.pdf), 1994 working paper, published 1995; Diebold's [later account of the test's use and limits](https://economics.sas.upenn.edu/sites/default/files/filevault/12-035.pdf) distinguishes forecast comparison from model selection. [↩](#fnref-note-646d)
-
-5. 
-   
    <a id="fn-note-616c706861676f"></a>
    
    Demis Hassabis and David Silver, [“AlphaGo's next move”](https://deepmind.google/blog/alphagos-next-move/), 27 May 2017, describes the strategies and subsequent human experimentation. That example concerns Go, not general economic replacement. [↩](#fnref-note-616c706861676f)
 
-6. 
+5. 
    
    <a id="fn-note-616363656c65726174696f6e"></a>
    

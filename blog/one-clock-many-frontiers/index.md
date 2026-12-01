@@ -14,13 +14,13 @@ That small distinction carries a large question about AI's economic transition. 
 
 **Note**
 
-**Assumed transition laws.** The constructions below use stipulated transition laws, not fitted adoption data. They isolate what a waiting-time calculation depends on before asking which process observations would support.
+**Assumed transition laws.** The transition laws below are assumed for the examples rather than fitted to adoption data. They isolate what a waiting-time calculation depends on before asking which process observations would support.
 
 <a id="the-future-transition-rule-matters"></a>
 
 ## The future transition rule matters
 
-For a finite, fixed absorbing Markov chain, the transient matrix $Q$ describes movement among states before the terminal event. If its spectral radius is less than one, the fundamental matrix and expected steps to absorption are:
+For a finite, fixed absorbing Markov chain, one whose crossed state is never left, the transient matrix $Q$ describes movement among the states that come before the crossing. If its spectral radius is less than one, the fundamental matrix and expected steps to absorption are:
 
 $$
 N=(I-Q)^{-1},\qquad \boldsymbol{t}=N\boldsymbol{1}.
@@ -91,9 +91,9 @@ Starting before setup gives an expectation of three periods; starting ready give
 
 ## States, transitions and uncertainty
 
-Each row of a transition matrix is a probability distribution: its entries are non-negative and sum to one. Independently fitted logistic curves need not satisfy that joint condition. If their probabilities sum above one, assigning a remainder to the final state gives a negative probability. The transition construction has to preserve the row before its uncertainty is sampled.
+Each row of a transition matrix is a probability distribution: its entries are non-negative and sum to one. If each transition probability is fitted with its own logistic curve, the fitted values need not satisfy that joint condition. If those probabilities sum above one, assigning a remainder to the final state gives a negative probability. The transition construction has to preserve the row before its uncertainty is sampled.
 
-The starting distribution also needs a meaning. A filtered distribution expresses what observations imply about the current state. A scenario distribution specifies an assumed starting point. A quasi-stationary distribution describes the state conditional on not yet being absorbed. The transient block loses probability through absorption; an ordinary stationary probability distribution is not interchangeable with these choices. Uncertainty bands inherit those choices. They can describe uncertainty in fitted parameters under a specified process without covering a different process, a changed observation rule or a new institutional arrangement.
+The starting distribution also needs a meaning. A filtered distribution expresses what observations imply about the current state. A scenario distribution specifies an assumed starting point. A quasi-stationary distribution describes the state conditional on not yet being absorbed. The transient block loses probability through absorption; an ordinary stationary probability distribution is not interchangeable with these choices. Uncertainty bands inherit those choices. They can describe uncertainty in the fitted parameters of one specified process; a different process, a changed observation rule or a new institutional arrangement lies outside them.
 
 <a id="elapsed-time-is-part-of-the-state"></a>
 
@@ -123,6 +123,6 @@ The measured event also matters. A share of firms using assistants describes som
 
 ## Local clocks in a changing economy
 
-The economy-wide clock in [One Yardstick](https://post-agi-economics.org/one-yardstick/) proposes following regimes towards agent-dominant execution, with different destinations according to whether households retain purchasing power. That ambition remains part of the inquiry. A local clock asks which task or sector frontier can be timed, through which transition process, and with which observations locating the system within it. The relationship between these scales has to be established rather than assumed.
+The economy-wide clock in [One Yardstick](https://post-agi-economics.org/one-yardstick/) proposes following regimes towards agent-dominant execution, with different destinations according to whether households retain purchasing power. The inquiry keeps that ambition. A local clock asks which task or sector frontier can be timed, through which transition process, and with which observations locating the system within it. The relationship between these scales has to be established rather than assumed.
 
-Such a model could compare conditional signal paths, describe heterogeneous diffusion or estimate a waiting time under a stated process. Its forecast would then have to [meet observed outcomes](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/) under a fixed event definition and information cutoff. Crossing one frontier can change another frontier's conditions. The useful question is which crossing we can describe, what moves it, and what work remains on the other side. The economy does not need to keep one appointment for those local questions to matter.
+Such a model could compare what happens under different assumed signal paths, describe adoption that spreads unevenly, or estimate a waiting time under a stated process. Its forecast would then have to [meet observed outcomes](https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/) under a fixed event definition and information cutoff. Crossing one frontier can change another frontier's conditions. The useful question is which crossing we can describe, what moves it, and what work remains on the other side. The economy does not need to keep one appointment for those local questions to matter.

@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # Cheap copies, scarce attention
 
-Making information becomes a different economic activity when producing another version is cheap. A specialist explanation can reach a smaller audience, a creator can explore more alternatives and a useful service can be adapted to a need that once cost too much to serve. The cost reduction opens possibilities while changing where the difficult work lies. Attention, verification and distribution still shape which possibilities become valuable. How do these complements change as production and selection become easier, and who receives the gain?
+Making information becomes a different economic activity when producing another version is cheap. A specialist explanation can reach a smaller audience, a creator can explore more alternatives and a useful service can be adapted to a need that once cost too much to serve. The cost reduction opens possibilities while changing where the difficult work lies. Attention, verification and distribution still shape which possibilities become valuable. How do these three, the complements cheap production still needs, change as production and selection become easier, and who gets the gain?
 
 [The Red Pill](https://post-agi-economics.org/blog/the-red-pill/) asks whether reusable intelligence could itself become a unit of exchange. This article follows a different part of that economic problem: how easier production changes selection, distribution and the value of reaching a particular audience.
 
@@ -24,7 +24,7 @@ Imagine a specialist reader who once chose among ten useful reports and now face
 
 Fluent text is one part of a useful report. Interviews, experiments, source access, verification and judgement can remain expensive. If checking dominates the cost, faster drafting may produce only a modest saving. If a tool helps compare evidence or locate inconsistencies, its contribution can be larger because it changes another stage of the work.
 
-Suppose, only for illustration, that preparing a specialist report takes one hundred units of active work: forty for research, twenty for drafting and forty for checking. Reducing drafting to two units lowers the whole requirement to eighty-two, not ten. If the same tool also halves the work of finding relevant sources without degrading the result, another twenty units become available. The economic contribution depends on the stages it changes.
+Suppose preparing a specialist report takes one hundred units of active work: forty for research, twenty for drafting and forty for checking. Cutting drafting from twenty units to two, a tenfold saving on that stage, lowers the whole requirement only to eighty-two. If finding relevant sources faster also halves the research work without degrading the result, another twenty units become available. The economic contribution depends on the stages it changes.
 
 | Stage | Earlier requirement | Faster drafting | Faster drafting and source finding |
 | --- | --: | --: | --: |
@@ -33,11 +33,11 @@ Suppose, only for illustration, that preparing a specialist report takes one hun
 | Checking | 40 | 40 | 40 |
 | Total active work | 100 | 82 | 62 |
 
-These are assumed workloads, not product results. They make verification's role explicit rather than placing it inside a vague “human in the loop” surcharge.
+The table gives checking its own line. Calling it “human in the loop” would hide the forty units of checking that remain.
 
 Creative production has a similar division. Generating alternatives can make exploration less costly; selection, coherence, rights and a distinctive practice give the result its particular value. A useful account follows that whole process instead of treating the count of generated outputs as completed work.
 
-An explanation and a reusable capability are also different goods. A working support procedure, for example, may carry knowledge of a task, the conditions under which it succeeds and the means of checking its result. Its useful transfer depends on those conditions being met in the receiving setting. [Reusing that capability](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/) (on DAO Studio) therefore includes adapting its dependencies and checking that its result still means what the recipient needs. Economically, reuse could reduce repeated setup while creating work around adaptation, verification and responsibility. That is a more specific exchange than selling another copy of a description.
+An explanation and a reusable capability are also different goods. A working support procedure, for example, may carry knowledge of a task, the conditions under which it succeeds and the means of checking its result. Its useful transfer depends on those conditions being met in the receiving setting. [Reusing that capability](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/) (on DAO Studio) therefore includes adapting its dependencies and checking that its result still means what the recipient needs. Reuse could save setting the procedure up again each time, while creating new work in adapting it, checking it and answering for it. That is a more specific exchange than selling another copy of a description.
 
 <a id="a-smaller-audience-can-become-worth-serving"></a>
 
@@ -51,9 +51,9 @@ Lower creation cost can make a specialised report or service viable at a smaller
 
 Imagine two services making equally useful reports. One already reaches many readers; the other has to find each reader from scratch. If the first can observe which questions recur, which explanations resolve them and why readers leave, its distribution can support faster improvement. Better fit can then bring more readers and more observations. Cheap production amplifies that loop when the service can afford to try more versions between observations.
 
-The loop is conditional. Clicks may reward a provocative title rather than a sound explanation. A large general audience may teach less about a specialist need than a small, direct relationship with the people who have it. More observations also help only if the service can interpret and use them; permitted access to feedback is a different asset from merely serving a large readership. Distribution is an advantage here through the learning it supports, not because size automatically supplies a better product.
+The loop is conditional. Clicks may reward a provocative title rather than a sound explanation. A large general audience may teach less about a specialist need than a small, direct relationship with the people who have it. More observations help only if the service can interpret and use them, and permission to see that feedback is a separate asset from the readership itself. Distribution is an advantage here through the learning it supports, not because size automatically supplies a better product.
 
-That makes a narrow audience interesting in another way. A producer who understands a recurring, costly question can improve around it without first winning a mass attention market. Lower production cost can make that relationship economical. The competing possibilities are a growing incumbent's feedback advantage and a specialist's closer fit, with selection costs and the audience's purposes deciding how either becomes useful.
+That makes a narrow audience interesting in another way. A producer who understands a recurring, costly question can improve around it without first winning a mass attention market. Lower production cost can make that relationship economical. So two advantages compete: the incumbent's feedback loop, which grows with its audience, and the specialist's closer fit. Selection costs and the audience's purposes decide how each one becomes useful.
 
 <a id="delegating-the-selection"></a>
 
@@ -63,7 +63,7 @@ Summarising, filtering and retrieval move part of the selection process into sys
 
 A producer may optimise for the filter rather than the ultimate reader. What the filter lets through influences whose work becomes visible, just as a publication's editorial policy or a search ranking can. Processing a document also differs from granting it authority: an agent needs a reason to rely on a claim, not merely the ability to extract its sentences.
 
-The economic question follows what useful selection costs, whose purposes it serves and what control the user retains. Delegation can make a wider range of material usable without eliminating the relationships and responsibilities around its use.
+The economic question follows what useful selection costs, whose purposes it serves and what control the user retains. Delegation can make a wider range of material usable, and the relationships and responsibilities around its use remain.
 
 <a id="where-the-saving-goes"></a>
 

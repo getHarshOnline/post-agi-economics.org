@@ -12,13 +12,13 @@ When I was young, our family sat together on Saturday evenings to watch *Jai Han
 
 By the time I wrote [Evolution of AI, and its future in B2B](https://daostudio.in/blog/evolution-of-ai-and-its-future-in-b2b/) (on DAO Studio) in May 2024, each family member could watch the show they wanted, when they wanted, on a device in their pocket. They could also become a creator. The important change was how people lived around the medium: a shared schedule became individual choices, with new expectations and new ways of reaching an audience.
 
-A transmission slot gives a programme a time and an audience somewhere to gather. An on-demand catalogue loosens that constraint. Yet making the next copy available does not make somebody watch it. The scarce thing has moved. The B2B essay follows that change into the organisation behind a conversational front desk; [Radio became Spotify](https://rawthoughts.in/blog/radio-became-spotify/) (on RawThoughts) follows the need, habits and institutional memory through the wider transition. Here the economic question is what happens to selection, payment and the work behind easier access.
+A transmission slot gives a programme a time and an audience somewhere to gather. An on-demand catalogue loosens that constraint. Yet making the next copy available does not make somebody watch it. The scarce thing has moved. The B2B essay follows that change into the organisation behind a conversational front desk; [Radio became Spotify](https://rawthoughts.in/blog/radio-became-spotify/) (on RawThoughts) follows the need, habits and institutional memory through the wider transition. The economic question I want to follow here is what happens to selection, payment and the work behind easier access.
 
 <a id="from-a-schedule-to-a-selection-problem"></a>
 
 ## From a schedule to a selection problem
 
-A broadcast schedule coordinates many viewers around one sequence. An on-demand catalogue permits different sequences, leaving each viewer with the work of finding and choosing. Producing another copy becomes easier; reaching a particular person remains a separate problem. Recommendation, editorial selection, search and the relationship between creator and audience acquire roles that differ from a transmission slot.
+A broadcast schedule coordinates many viewers around one sequence. An on-demand catalogue permits different sequences, leaving each viewer with the work of finding and choosing. Producing another copy becomes easier; reaching a particular person remains a separate problem. Recommendation, editorial selection, search and the relationship between creator and audience take on roles that differ from a transmission slot's.
 
 The measures follow that change. YouTube distinguishes thumbnail impressions, views, estimated unique viewers and watch time.<sup><a id="fnref-note-617474656e74696f6e"></a>[1](#fn-note-617474656e74696f6e)</sup> A programme can be widely exposed and scarcely watched, or watched deeply by a smaller audience. These observations describe different aspects of attention. When rewards depend on one of them, people may change how they package and produce their work to meet it. What becomes easy to distribute and what becomes profitable to make can diverge.
 
@@ -26,7 +26,7 @@ The measures follow that change. YouTube distinguishes thumbnail impressions, vi
 
 ## Rights travel through the new distribution system
 
-Streaming makes a catalogue accessible through a service, while recordings, compositions and contractual claims remain with their rightsholders. Spotify describes payments to recording and publishing rightsholders, with artists and songwriters paid according to their agreements, rather than through a universal fixed per-stream rate.<sup><a id="fnref-note-726f79616c74696573"></a>[2](#fn-note-726f79616c74696573)</sup> The cost of delivering a copy and the contractual path of its income are therefore separate parts of the arrangement. Cheaper delivery can coexist with concentrated catalogue rights or a new intermediary. The constraint may move toward access to the work, access to the audience, or the ability to retain a share of payment.
+Streaming makes a catalogue accessible through a service, while recordings, compositions and contractual claims remain with their rightsholders. Spotify describes payments to recording and publishing rightsholders, with artists and songwriters paid according to their agreements, rather than through a universal fixed per-stream rate.<sup><a id="fnref-note-726f79616c74696573"></a>[2](#fn-note-726f79616c74696573)</sup> The cost of delivering a copy and the contractual path of its income are therefore separate parts of the arrangement. Cheaper delivery can coexist with concentrated catalogue rights or a new intermediary. The constraint may move towards access to the work, access to the audience, or the ability to retain a share of payment.
 
 Uploading changes who can participate. Earning a livelihood also requires sustained demand and a claim on the resulting income. As [copies become cheaper](https://post-agi-economics.org/blog/cheap-copies-scarce-attention/), selection and distribution still shape which work reaches an audience and through which relationship its income returns.
 
@@ -34,9 +34,9 @@ Uploading changes who can participate. Earning a livelihood also requires sustai
 
 ## The front desk and the organisation behind it
 
-A conversational front desk raises a related economic possibility. Instead of translating a need into a company's menus, a person states the need and the organisation works out how to meet it. The simpler surface asks more of the business: records must be available, responsibility clear and a request connected to a means of fulfilment. Information, exception handling and commercial relationships become part of the interface's practical reach. The valuable change is the reorganisation that makes the simpler surface useful.
+A conversational front desk raises a related economic possibility. Instead of translating a need into a company's menus, a person states the need and the organisation works out how to meet it. The simpler surface asks more of the business: records must be available, responsibility clear and a request connected to a means of fulfilment. How far the interface really reaches depends on the information behind it, how it handles exceptions and the commercial relationships it can draw on. The valuable change is the reorganisation that makes the simpler surface useful.
 
-Those complements can support businesses in their own right. An integration service may be valuable while systems remain incompatible. A common standard could remove one part of its function while changing relationships create another. Its duration depends on the work it performs and the alternatives that become available.
+Those complements can support businesses in their own right. An integration service may be valuable while systems remain incompatible. A common standard could take away part of the service's job while changing relationships hand it another, and how long it lasts depends on the work it does and the alternatives that arrive.
 
 <a id="the-paths-that-survive-in-memory"></a>
 

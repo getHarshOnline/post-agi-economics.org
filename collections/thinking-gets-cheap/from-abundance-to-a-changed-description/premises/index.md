@@ -25,7 +25,7 @@ $$
 =30.
 $$
 
-The units are hypothetical money amounts for one unchanged service, not measured AI savings. Taxes, financing and additional fixed costs are left outside this first comparison.
+The units are made-up money amounts for one unchanged service. Taxes, financing and additional fixed costs are left outside this first comparison.
 
 | Price after the improvement | Production cost | Supplier's residual | Customer saving | Increase in supplier's residual |
 | --: | --: | --: | --: | --: |
@@ -33,7 +33,7 @@ The units are hypothetical money amounts for one unchanged service, not measured
 | 105 | 70 | 35 | 15 | 15 |
 | 90 | 70 | 20 | 30 | 0 |
 
-Each row contains the same technology. What differs is the price arrangement. A fixed-price contract leaves the saving initially with the supplier. Full pass-through preserves its old residual and lowers the customer's bill. The middle row shares the immediate benefit.
+Each row contains the same technology. What differs is the price arrangement. A fixed-price contract leaves the saving initially with the supplier. Full pass-through, where the price falls by the whole thirty, leaves the supplier its old 20 and lowers the customer's bill. The middle row shares the immediate benefit.
 
 Competition, bargaining and contractual terms help explain which row resembles an actual transaction. They cannot be inferred from the cost reduction. Nor does the supplier's residual tell us which person ultimately receives it: the business could distribute it, invest it or use it to meet another obligation.
 
@@ -43,7 +43,7 @@ Competition, bargaining and contractual terms help explain which row resembles a
 
 The table looks different from the other side of the old expenditure. If all thirty units were wages removed from this service, a worker loses thirty while the transaction becomes cheaper to supply. In the first row the supplier gains that amount. In the last row customers gain it through their lower bills. The former worker need not be the customer receiving the saving.
 
-If instead the improvement reduces electricity use or rework, another set of payments and resources changes. The same cost number can conceal different income effects. That is why a local gain and a household gain require connected accounts, rather than a presumption that the saving reaches everyone equally. [Income and prices meet inside the household's budget](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/productivity-and-purchasing-power/).
+If instead the improvement reduces electricity use or rework, another set of payments and resources changes. The same cost number can conceal different income effects. So to know whether a saving in one service leaves households better off, you have to follow the same thirty units into the incomes of the people who used to receive them and the bills of the people who pay. [Income and prices meet inside the household's budget](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/productivity-and-purchasing-power/).
 
 <a id="the-first-transaction-is-not-the-whole-adjustment"></a>
 

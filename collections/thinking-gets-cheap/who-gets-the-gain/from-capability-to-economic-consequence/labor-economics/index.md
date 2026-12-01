@@ -10,13 +10,13 @@ Author: Harsh Joshi
 
 Two accounting teams do similar work. One has clean records, stable interfaces and a manager able to redesign approvals. The other spends its days reconciling inconsistent documents and finding missing authorisations. An occupation-level exposure score can place them together while the technology reaches their work very differently.
 
-The occupational label hides the work of those two hypothetical teams. Capability reaches tasks through an organisation; changed tasks can alter output, hours, hiring and pay. The evidence becomes much more interesting when we keep those objects in view. An exposure score, a resolved support issue and an entry-level hire each reveal a different part of the movement.
+The occupational label hides the work of those two hypothetical teams. Capability reaches tasks through an organisation; changed tasks can alter output, hours, hiring and pay. The evidence becomes much more interesting when we keep each of those steps in view. An exposure score, a resolved support issue and an entry-level hire each reveal a different part of the movement.
 
 <a id="a-task-description-is-not-a-deployment-record"></a>
 
 ## A task description is not a deployment record
 
-Exposure measures compare descriptions of work with an assessment of what a technology could do. That can locate an opportunity or a vulnerability. It does not observe a firm's permissions, data quality, integration costs or willingness to change its process. The two teams' different capacity to reorganise makes this gap substantive, rather than merely a delay before an identical deployment reaches both.
+Exposure measures compare descriptions of work with an assessment of what a technology could do. That can locate an opportunity or a vulnerability. It does not observe a firm's permissions, data quality, integration costs or willingness to change its process. The two teams differ in how far they can reorganise, so the same score leads to two different deployments, and waiting will not make them the same.
 
 Actual adoption also means several things. A person drafting emails, a team using suggestions in every case, and a system closing cases without human intervention are not interchangeable treatments. [Pulito and coauthors' Danish study](https://docs.iza.org/dp18515.pdf) links surveys to employer-worker records and finds adoption associated with firm capacity, digital infrastructure and workforce composition; exposure measures differ in how well they predict it. That is evidence about who adopts, not an estimate of what adoption does to wages.
 
@@ -26,7 +26,7 @@ Actual adoption also means several things. A person drafting emails, a team usin
 
 A support assistant may help novices recognise a problem more quickly. A planning system may reduce avoidable rework. Automation may remove a task, while new verification work takes its place. Each can raise output per worker through a different mechanism. Brynjolfsson, Li and Raymond's May 2025 journal article follows 5,172 customer-support agents at one business-software firm. Its staggered introduction of assistance raises issues resolved per hour by about 15%, with unequal gains across experience levels.<sup><a id="fnref-note-737570706f7274"></a>[1](#fn-note-737570706f7274)</sup> It is useful precisely because the work and treatment are specific. It does not estimate an economy-wide employment response.
 
-[Aldasoro and coauthors' January 2026 European firm study](https://www.bis.org/publications/working-paper-1325-ai-adoption-productivity-and-employment-evidence-european-firms) instead matches survey and financial data and uses US peer adoption as an instrument. It estimates higher labour productivity, consistent with capital deepening, without short-run employment losses; complementary investment and firm size matter. The causal interpretation depends on that instrument's assumptions. Neither the short horizon nor the sampled firms establishes that displacement cannot happen elsewhere or later.
+[Aldasoro and coauthors' January 2026 European firm study](https://www.bis.org/publications/working-paper-1325-ai-adoption-productivity-and-employment-evidence-european-firms) instead matches survey and financial data and uses US peer adoption as an instrument. It estimates higher labour productivity, consistent with capital deepening, without short-run employment losses; complementary investment and firm size matter. The causal interpretation depends on that instrument's assumptions. The estimate covers a short horizon and the sampled firms; displacement elsewhere or later lies outside it.
 
 If demand expands, saved time may support more output. If demand is fixed, the same saving may reduce hours or headcount. If the firm improves quality, a quantity measure can miss part of the gain. A task-level result does not select its destination.
 
@@ -36,7 +36,7 @@ A deployment can also change demand for the work. [A buyer finding the answer ne
 
 ## Little average change can coexist with changing tasks
 
-Humlum and Vestergaard's 13 March 2026 study links surveys in eleven exposed Danish occupations to administrative records through December 2024. In its adopter comparison, differential earnings and recorded-hours effects are near zero, with effects larger than about 2% ruled out over the two years after ChatGPT's launch. Yet tasks change and new oversight work appears.<sup><a id="fnref-note-64656e6d61726b"></a>[2](#fn-note-64656e6d61726b)</sup> A small average difference between adopters and non-adopters is compatible with substantial reorganisation. A change common to both groups is not identified directly by that comparison.
+Humlum and Vestergaard's 13 March 2026 study links surveys in eleven exposed Danish occupations to administrative records through December 2024. In its adopter comparison, differential earnings and recorded-hours effects are near zero, with effects larger than about 2% ruled out over the two years after ChatGPT's launch. Yet tasks change and new oversight work appears.<sup><a id="fnref-note-64656e6d61726b"></a>[2](#fn-note-64656e6d61726b)</sup> A small average difference between adopters and non-adopters is compatible with substantial reorganisation. A change that reached adopters and non-adopters alike is not identified directly by that comparison.
 
 Expectations are another observation. The March 2026 revision of Yotzov and coauthors' firm survey covers almost 6,000 executives in the US, UK, Germany and Australia. Most report little employment or productivity impact over the preceding three years, while expecting larger changes over the next three. These are reports and forecasts, not a randomised estimate of adoption's effect.<sup><a id="fnref-note-6669726d73"></a>[3](#fn-note-6669726d73)</sup> Its October 2026 revision adds countries and a later survey and is a separate observation.
 
@@ -103,7 +103,7 @@ A convincing account connects actual use to quality-adjusted output, full operat
 
 ## Comparing observations about work and demand
 
-These studies observe different units and outcomes. The comparison keeps their settings and time boundaries beside the result, rather than treating a shared technological label as a shared treatment.
+These studies observe different units and outcomes. The table puts each study's setting and time boundary beside its result, so that studies sharing the label “AI” are read as the different treatments they are.
 
 | Study | Setting and unit | Comparison | Outcome observed | Time boundary and interpretation |
 | --- | --- | --- | --- | --- |
