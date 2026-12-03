@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -430,7 +430,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://post-agi-economics.org/blog/one-clock-many-frontiers/#article","@type":"TechArticle","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2025-09-15"},"description":"The same present crossing probability can imply different waiting times when future transition rules differ.","headline":"The time between frontiers","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-folio"}]},"identifier":"content:post-agi-clock-limits","image":[{"@type":"ImageObject","caption":"The top panel shows the probability of still waiting after each period; the lower panel shows the probability of the first crossing in that period. The curves continue beyond the displayed sixteen periods; each mean summarises the whole waiting-time distribution.\n","contentUrl":"https://post-agi-economics.org/blog/one-clock-many-frontiers/survival-and-waiting.svg","description":"Raising later crossing probabilities from 0.1 to 0.5 shortens the survival tail and expected wait from ten to 2.8 periods, despite the shared first-period probability of 0.1."}],"inLanguage":"en","keywords":["absorbing Markov chains","time-varying transitions","waiting times","Weibull survival","AI adoption frontiers"],"mainEntityOfPage":{"@id":"https://post-agi-economics.org/blog/one-clock-many-frontiers/","@type":"WebPage","name":"The time between frontiers","relatedLink":["https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/","https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/measuring-ai-diffusion/","https://post-agi-economics.org/blog/one-yardstick-one-clock/"],"url":"https://post-agi-economics.org/blog/one-clock-many-frontiers/"},"name":"The time between frontiers","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"The time between frontiers\nTwo frontiers each have a ten percent chance of being crossed in the next period. One keeps that chance in every later period; the other rises to fifty percent after the first. Their present probabilities agree. Their expected waiting times do not.\nThat small distinction carries a large question about AI\u0027s economic transition. A model of a task can improve, a firm can gain access, a deployment can become reliable and an institution can permit a new arrangement. Each movement can change the conditions for another. A clock needs to follow those processes closely enough to make the waiting meaningful. Its apparent precision is worth little if the rule governing tomorrow\u0027s transitions remains hidden.\nNote\nAssumed transition laws. The transition laws below are assumed for the examples rather than fitted to adoption data. They isolate what a waiting-time calculation depends on before asking which process observations would support.\nThe future transition rule matters\nFor a finite, fixed absorbing Markov chain, one whose crossed state is never left, the transient matrix Q describes movement among the states that come before the crossing. If its spectral radius is less than one, the fundamental matrix and expected steps to absorption are:\n\nN=(I-Q)^{-1},\\qquad \\boldsymbol{t}=N\\boldsymbol{1}.\n\nHere \\boldsymbol{1} is a column of ones; the row sums of N count expected periods before the crossing. Grinstead and Snell\u0027s probability text develops the fixed-process result.\nConsider a frontier with a 10 percent chance of being crossed in each period, independently while it remains uncrossed. Its expected waiting time is ten periods. Now let the probability be 10 percent in the first period and 50 percent in every later period. One period passes in all cases. With probability 0.9 the frontier remains uncrossed, and the remaining expectation is two periods:\n\n\\mathbb{E}[T]=1+0.9\\times2=2.8\\text{ periods}.\n\nRaising later crossing probabilities from 0.1 to 0.5 shortens the survival tail and expected wait from ten to 2.8 periods, despite the shared first-period probability of 0.1.\nThe top panel shows the probability of still waiting after each period; the lower panel shows the probability of the first crossing in that period. The curves continue beyond the displayed sixteen periods; each mean summarises the whole waiting-time distribution.\nThe two paths have the same current crossing probability and different waiting times. Today\u0027s probability becomes a countdown only after we specify how the rule behaves in the future.\nWith changing transient matrices and initial row distribution \\alpha, survival after k periods is:\n\n\\Pr(T\u003ek)=\\alpha Q_0Q_1\\cdots Q_{k-1}\\boldsymbol{1}.\n\nAt k=0 the product is the identity and survival is one. Summing these survival probabilities gives the expected waiting time when the sum is finite. Freezing the current matrix answers a different conditional question: how long would the transition take if today\u0027s rule persisted?\nA clock with two transient states\nTake a process with states “awaiting setup”, “ready” and “crossed”. In each period, the awaiting state stays put with probability one half, reaches readiness with probability one quarter and crosses directly with probability one quarter. The ready state either stays or crosses, each with probability one half. Once crossed, the process stays crossed:\n\nP=\n\\begin{pmatrix}\n0.5\u00260.25\u00260.25\\\\\n0\u00260.5\u00260.5\\\\\n0\u00260\u00261\n\\end{pmatrix},\n\\qquad\nQ=\n\\begin{pmatrix}\n0.5\u00260.25\\\\\n0\u00260.5\n\\end{pmatrix}.\n\nConsequently:\n\nN=\n\\begin{pmatrix}\n2\u00261\\\\\n0\u00262\n\\end{pmatrix},\n\\qquad\n\\boldsymbol{t}=\n\\begin{pmatrix}\n3\\\\\n2\n\\end{pmatrix}.\n\nStarting before setup gives an expectation of three periods; starting ready gives two. The difference comes from the transition law, not from the names assigned to the states.\nStates, transitions and uncertainty\nEach row of a transition matrix is a probability distribution: its entries are non-negative and sum to one. If each transition probability is fitted with its own logistic curve, the fitted values need not satisfy that joint condition. If those probabilities sum above one, assigning a remainder to the final state gives a negative probability. The transition construction has to preserve the row before its uncertainty is sampled.\nThe starting distribution also needs a meaning. A filtered distribution expresses what observations imply about the current state. A scenario distribution specifies an assumed starting point. A quasi-stationary distribution describes the state conditional on not yet being absorbed. The transient block loses probability through absorption; an ordinary stationary probability distribution is not interchangeable with these choices. Uncertainty bands inherit those choices. They can describe uncertainty in the fitted parameters of one specified process; a different process, a changed observation rule or a new institutional arrangement lies outside them.\nElapsed time is part of the state\nIn a fixed absorbing chain with initial row vector \\alpha, the probability of remaining transient after k steps is \\alpha Q^k\\boldsymbol{1}. The waiting time has a discrete phase-type distribution. A negative-binomial approximation would need its own conditions and an account of approximation error; adding more states does not supply either.\nSome crossings depend on the time already spent waiting. A project awaiting permission for a day may face different prospects from one awaiting it for a year. For a Weibull survival function S(u)=\\exp(-\\lambda u^\\kappa), with \\lambda,\\kappa\u003e0, the probability of surviving a further t after already surviving s is:\n\n\\Pr(T\u003es+t\\mid T\u003es)\n=\\frac{S(s+t)}{S(s)}\n=\\exp\\left[-\\lambda\\big((s+t)^\\kappa-s^\\kappa\\big)\\right].\n\nElapsed duration affects conditional survival; when \\kappa=1, this expression reduces to the memoryless exponential case. A clock whose state omits relevant duration can confuse these different waiting situations.\nWhat crossing the frontier means\nAbsorption is a strong mathematical condition: the process cannot leave its terminal state. Economic persistence can be weaker. A technology may become entrenched through integration and switching costs while remaining vulnerable to restrictions, changed prices or a better alternative. One firm\u0027s lock-in need not be another firm\u0027s lack of choice.\nThe measured event also matters. A share of firms using assistants describes something different from a share of valuable work executed autonomously. A benchmark score describes capability under a test; deployed coverage includes operating conditions. A revised survey question can move the reported adoption series without changing any workflow on that date. These definitions determine the frontier the clock would time.\nLocal clocks in a changing economy\nThe economy-wide clock in One Yardstick proposes following regimes towards agent-dominant execution, with different destinations according to whether households retain purchasing power. The inquiry keeps that ambition. A local clock asks which task or sector frontier can be timed, through which transition process, and with which observations locating the system within it. The relationship between these scales has to be established rather than assumed.\nSuch a model could compare what happens under different assumed signal paths, describe adoption that spreads unevenly, or estimate a waiting time under a stated process. Its forecast would then have to meet observed outcomes under a fixed event definition and information cutoff. Crossing one frontier can change another frontier\u0027s conditions. The useful question is which crossing we can describe, what moves it, and what work remains on the other side. The economy does not need to keep one appointment for those local questions to matter.\n","url":"https://post-agi-economics.org/blog/one-clock-many-frontiers/","usageInfo":{"@id":"https://post-agi-economics.org/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://post-agi-economics.org/blog/one-clock-many-frontiers/#article","@type":"TechArticle","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2025-09-15"},"description":"The same present crossing probability can imply different waiting times when future transition rules differ.","headline":"The time between frontiers","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-folio"}]},"identifier":"content:post-agi-clock-limits","image":[{"@type":"ImageObject","caption":"The top panel shows the probability of still waiting after each period; the lower panel shows the probability of the first crossing in that period. The curves continue beyond the displayed sixteen periods; each mean summarises the whole waiting-time distribution.\n","contentUrl":"https://post-agi-economics.org/blog/one-clock-many-frontiers/survival-and-waiting.svg","description":"Raising later crossing probabilities from 0.1 to 0.5 shortens the survival tail and expected wait from ten to 2.8 periods, despite the shared first-period probability of 0.1."}],"inLanguage":"en","keywords":["absorbing Markov chains","time-varying transitions","waiting times","Weibull survival","AI adoption frontiers"],"mainEntityOfPage":{"@id":"https://post-agi-economics.org/blog/one-clock-many-frontiers/","@type":"WebPage","name":"The time between frontiers","relatedLink":["https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/a-forecast-meets-its-outcome/","https://post-agi-economics.org/collections/thinking-gets-cheap/models-and-measures/measuring-ai-diffusion/","https://post-agi-economics.org/blog/one-yardstick-one-clock/"],"url":"https://post-agi-economics.org/blog/one-clock-many-frontiers/"},"name":"The time between frontiers","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.post-agi-economics.org/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"The time between frontiers\nTwo frontiers each have a ten percent chance of being crossed in the next period. One keeps that chance in every later period; the other rises to fifty percent after the first. Their present probabilities agree. Their expected waiting times do not.\nThat small distinction carries a large question about AI\u0027s economic transition. A model of a task can improve, a firm can gain access, a deployment can become reliable and an institution can permit a new arrangement. Each movement can change the conditions for another. A clock needs to follow those processes closely enough to make the waiting meaningful. Its apparent precision is worth little if the rule governing tomorrow\u0027s transitions remains hidden.\nNote\nAssumed transition laws. The transition laws below are assumed for the examples rather than fitted to adoption data. They isolate what a waiting-time calculation depends on before asking which process observations would support.\nThe future transition rule matters\nFor a finite, fixed absorbing Markov chain, one whose crossed state is never left, the transient matrix Q describes movement among the states that come before the crossing. If its spectral radius is less than one, the fundamental matrix and expected steps to absorption are:\n\nN=(I-Q)^{-1},\\qquad \\boldsymbol{t}=N\\boldsymbol{1}.\n\nHere \\boldsymbol{1} is a column of ones; the row sums of N count expected periods before the crossing. Grinstead and Snell\u0027s probability text develops the fixed-process result.\nConsider a frontier with a 10 percent chance of being crossed in each period, independently while it remains uncrossed. Its expected waiting time is ten periods. Now let the probability be 10 percent in the first period and 50 percent in every later period. One period passes in all cases. With probability 0.9 the frontier remains uncrossed, and the remaining expectation is two periods:\n\n\\mathbb{E}[T]=1+0.9\\times2=2.8\\text{ periods}.\n\nRaising later crossing probabilities from 0.1 to 0.5 shortens the survival tail and expected wait from ten to 2.8 periods, despite the shared first-period probability of 0.1.\nThe top panel shows the probability of still waiting after each period; the lower panel shows the probability of the first crossing in that period. The curves continue beyond the displayed sixteen periods; each mean summarises the whole waiting-time distribution.\nThe two paths have the same current crossing probability and different waiting times. Today\u0027s probability becomes a countdown only after we specify how the rule behaves in the future.\nWith changing transient matrices and initial row distribution \\alpha, survival after k periods is:\n\n\\Pr(T\u003ek)=\\alpha Q_0Q_1\\cdots Q_{k-1}\\boldsymbol{1}.\n\nAt k=0 the product is the identity and survival is one. Summing these survival probabilities gives the expected waiting time when the sum is finite. Freezing the current matrix answers a different conditional question: how long would the transition take if today\u0027s rule persisted?\nA clock with two transient states\nTake a process with states “awaiting setup”, “ready” and “crossed”. In each period, the awaiting state stays put with probability one half, reaches readiness with probability one quarter and crosses directly with probability one quarter. The ready state either stays or crosses, each with probability one half. Once crossed, the process stays crossed:\n\nP=\n\\begin{pmatrix}\n0.5\u00260.25\u00260.25\\\\\n0\u00260.5\u00260.5\\\\\n0\u00260\u00261\n\\end{pmatrix},\n\\qquad\nQ=\n\\begin{pmatrix}\n0.5\u00260.25\\\\\n0\u00260.5\n\\end{pmatrix}.\n\nConsequently:\n\nN=\n\\begin{pmatrix}\n2\u00261\\\\\n0\u00262\n\\end{pmatrix},\n\\qquad\n\\boldsymbol{t}=\n\\begin{pmatrix}\n3\\\\\n2\n\\end{pmatrix}.\n\nStarting before setup gives an expectation of three periods; starting ready gives two. The difference comes from the transition law, not from the names assigned to the states.\nStates, transitions and uncertainty\nEach row of a transition matrix is a probability distribution: its entries are non-negative and sum to one. If each transition probability is fitted with its own logistic curve, the fitted values need not satisfy that joint condition. If those probabilities sum above one, assigning a remainder to the final state gives a negative probability. The transition construction has to preserve the row before its uncertainty is sampled.\nThe starting distribution also needs a meaning. A filtered distribution expresses what observations imply about the current state. A scenario distribution specifies an assumed starting point. A quasi-stationary distribution describes the state conditional on not yet being absorbed. The transient block loses probability through absorption; an ordinary stationary probability distribution is not interchangeable with these choices. Uncertainty bands inherit those choices. They can describe uncertainty in the fitted parameters of one specified process; a different process, a changed observation rule or a new institutional arrangement lies outside them.\nElapsed time is part of the state\nIn a fixed absorbing chain with initial row vector \\alpha, the probability of remaining transient after k steps is \\alpha Q^k\\boldsymbol{1}. The waiting time has a discrete phase-type distribution. A negative-binomial approximation would need its own conditions and an account of approximation error; adding more states does not supply either.\nSome crossings depend on the time already spent waiting. A project awaiting permission for a day may face different prospects from one awaiting it for a year. For a Weibull survival function S(u)=\\exp(-\\lambda u^\\kappa), with \\lambda,\\kappa\u003e0, the probability of surviving a further t after already surviving s is:\n\n\\Pr(T\u003es+t\\mid T\u003es)\n=\\frac{S(s+t)}{S(s)}\n=\\exp\\left[-\\lambda\\big((s+t)^\\kappa-s^\\kappa\\big)\\right].\n\nElapsed duration affects conditional survival; when \\kappa=1, this expression reduces to the memoryless exponential case. A clock whose state omits relevant duration can confuse these different waiting situations.\nWhat crossing the frontier means\nAbsorption is a strong mathematical condition: the process cannot leave its terminal state. Economic persistence can be weaker. A technology may become entrenched through integration and switching costs while remaining vulnerable to restrictions, changed prices or a better alternative. One firm\u0027s lock-in need not be another firm\u0027s lack of choice.\nThe measured event also matters. A share of firms using assistants describes something different from a share of valuable work executed autonomously. A benchmark score describes capability under a test; deployed coverage includes operating conditions. A revised survey question can move the reported adoption series without changing any workflow on that date. These definitions determine the frontier the clock would time.\nLocal clocks in a changing economy\nThe economy-wide clock in One Yardstick proposes following regimes towards agent-dominant execution, with different destinations according to whether households retain purchasing power. The inquiry keeps that ambition. A local clock asks which task or sector frontier can be timed, through which transition process, and with which observations locating the system within it. The relationship between these scales has to be established rather than assumed.\nSuch a model could compare what happens under different assumed signal paths, describe adoption that spreads unevenly, or estimate a waiting time under a stated process. Its forecast would then have to meet observed outcomes under a fixed event definition and information cutoff. Crossing one frontier can change another frontier\u0027s conditions. The useful question is which crossing we can describe, what moves it, and what work remains on the other side. The economy does not need to keep one appointment for those local questions to matter.\n","url":"https://post-agi-economics.org/blog/one-clock-many-frontiers/","usageInfo":{"@id":"https://post-agi-economics.org/terms/"}}</script>
   
 
   
@@ -528,7 +528,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;" 
 
 
   
@@ -726,6 +726,27 @@
 >About</a><p class="frame__destination-description">What Post-AGI Economics studies, the three lines of inquiry it follows, and how One Yardstick, MONAD and RawThoughts connect to it.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.post-agi-economics.org&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -767,7 +788,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -812,8 +833,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2025-09-15">15 September 2025</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=absorbing%20Markov%20chains" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:post-agi-economics"
+ data-gazette-destination-content="content:post-agi-economics-search"
+
+
+ data-gazette-destination-theme="theme:folio"
+ 
+
+
+
+
+
+
+
+>absorbing Markov chains</a></li>
+
+<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=time-varying%20transitions" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:post-agi-economics"
+ data-gazette-destination-content="content:post-agi-economics-search"
+
+
+ data-gazette-destination-theme="theme:folio"
+ 
+
+
+
+
+
+
+
+>time-varying transitions</a></li>
+
+<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=waiting%20times" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:post-agi-economics"
+ data-gazette-destination-content="content:post-agi-economics-search"
+
+
+ data-gazette-destination-theme="theme:folio"
+ 
+
+
+
+
+
+
+
+>waiting times</a></li>
+
+<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=Weibull%20survival" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:post-agi-economics"
+ data-gazette-destination-content="content:post-agi-economics-search"
+
+
+ data-gazette-destination-theme="theme:folio"
+ 
+
+
+
+
+
+
+
+>Weibull survival</a></li>
+
+<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=AI%20adoption%20frontiers" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:post-agi-economics"
+ data-gazette-destination-content="content:post-agi-economics-search"
+
+
+ data-gazette-destination-theme="theme:folio"
+ 
+
+
+
+
+
+
+
+>AI adoption frontiers</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1192,215 +1422,22 @@ N=
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2025-09-15">15 September 2025</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=absorbing%20Markov%20chains" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:post-agi-economics"
- data-gazette-destination-content="content:post-agi-economics-search"
-
-
- data-gazette-destination-theme="theme:folio"
- 
-
-
-
-
-
-
-
->absorbing Markov chains</a></li>
-
-<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=time-varying%20transitions" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:post-agi-economics"
- data-gazette-destination-content="content:post-agi-economics-search"
-
-
- data-gazette-destination-theme="theme:folio"
- 
-
-
-
-
-
-
-
->time-varying transitions</a></li>
-
-<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=waiting%20times" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:post-agi-economics"
- data-gazette-destination-content="content:post-agi-economics-search"
-
-
- data-gazette-destination-theme="theme:folio"
- 
-
-
-
-
-
-
-
->waiting times</a></li>
-
-<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=Weibull%20survival" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:post-agi-economics"
- data-gazette-destination-content="content:post-agi-economics-search"
-
-
- data-gazette-destination-theme="theme:folio"
- 
-
-
-
-
-
-
-
->Weibull survival</a></li>
-
-<li><a href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;search&#x2F;?keyword=AI%20adoption%20frontiers" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:post-agi-economics"
- data-gazette-destination-content="content:post-agi-economics-search"
-
-
- data-gazette-destination-theme="theme:folio"
- 
-
-
-
-
-
-
-
->AI adoption frontiers</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1425,8 +1462,8 @@ N=
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="The time between frontiers" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="The time between frontiers" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1596,21 +1633,7 @@ N=
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1619,10 +1642,10 @@ N=
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1845,6 +1868,8 @@ N=
         
           
         
+          
+        
       
         <a class="frame__brand frame__footer-brand" href="https:&#x2F;&#x2F;post-agi-economics.org&#x2F;" 
 
@@ -1923,7 +1948,7 @@ N=
           
         
         
-          <li><a href="mailto:mail@rawthoughts.in" 
+          <li><a href="mailto:hi@post-agi-economics.org" 
 
 
 
