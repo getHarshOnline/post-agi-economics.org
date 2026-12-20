@@ -33,7 +33,7 @@ Nothing in that interval explains which price is agreed. Competing equivalent su
 
 <a id="follow-the-right-not-merely-the-asset"></a>
 
-## Follow the right, not merely the asset
+## Who has a claim on the output?
 
 Owning a piece of equipment, operating it, holding a contract for its output and owning a company that supplies it confer different claims. A contract can reserve capacity without granting a right to all future scarcity income. A provider can control an interface while licensing the underlying asset from someone else. These distinctions matter when a capability improvement changes demand. Who can raise the price? Who bears expansion cost? Who can substitute? Who has promised a fixed service level? Which party receives the saving? Under different contracts, the same technical bottleneck can leave its gains and costs with different people. Describing an industry's “winners” without those relationships risks attaching the benefit to the most visible name rather than its recipient.
 
@@ -47,7 +47,7 @@ A shortage can invite entry, expansion or substitution. Higher prices may financ
 
 ## Cheap capability can coexist with concentrated dependence
 
-A user may have access to inexpensive outputs while depending on a small set of providers. Low marginal cost and a competitive retail price do not establish a resilient supply arrangement. The [Financial Stability Board's 2024 AI assessment](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) identifies third-party dependence, provider concentration and correlated behaviour among financial-sector vulnerabilities. It does not prove that every AI market concentrates. It gives a concrete reason to examine shared infrastructure and the ways it can fail, market by market and separately from price. Open weights, portability or more providers could weaken a rent. Conversely, proprietary workflows or scarce access could preserve it even as a model's price falls. Both are countercases a serious claim has to face.
+A user may have access to inexpensive outputs while depending on a small set of providers. Low marginal cost and a competitive retail price do not establish a resilient supply arrangement. The [Financial Stability Board's 2024 AI assessment](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) identifies third-party dependence, provider concentration and correlated behaviour among financial-sector vulnerabilities. It gives a concrete reason to examine shared infrastructure and the ways it can fail, market by market and separately from price. Open weights, portability or more providers could weaken a rent. Conversely, proprietary workflows or scarce access could preserve it even as a model's price falls.
 
 <a id="the-duration-of-a-rent"></a>
 

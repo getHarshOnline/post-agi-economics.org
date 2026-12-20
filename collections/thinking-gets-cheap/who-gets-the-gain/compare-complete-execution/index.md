@@ -65,7 +65,7 @@ The cheaper arrangement still required twice as much review and correction. Keep
 
 **Note**
 
-**The example's cost assumptions.** This example assumes no additional setup or operating expense. A real comparison needs those costs, the intended mix of invoices and an agreed review procedure. Different cases, prices or review effort can reverse the result; the arithmetic is not evidence of either executor's performance.
+**What could reverse the result?** We assumed zero additional setup and operating costs. Include those costs, use your own mix of invoices and prices, and agree how much review each case needs before comparing the two.
 
 <a id="adoption-is-a-different-event"></a>
 

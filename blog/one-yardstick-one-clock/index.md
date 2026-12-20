@@ -18,17 +18,17 @@ The yardstick judges execution against a measurable value function, a valid eval
 
 **Note**
 
-**Time to Agent-Dominant Execution is research, with calculations to test and observations still to fit.** It has not produced an empirical forecast. A formula for a clock is a beginning; making it tell us something useful about the world is the work.
+**How much time do we have?** Time to Agent-Dominant Execution is a proposed clock. Before it can give us an empirical forecast, we need to test the calculations and fit the model to observations.
 
 <a id="the-annoying-part-nobody-wants-to-hear"></a>
 
 ## The annoying part nobody wants to hear
 
-My starting claim is that many apparent intelligence failures are failures to instrument the work. The value is vague, nobody can reliably judge the result, or the system has no means to act on its answer. A more capable model can still fail in that arrangement. The July 2025 Project NANDA report gave this problem its memorable “95 percent” headline about unsuccessful enterprise AI. Its findings about integration and learning give no universal failure rate, and they don't prove my execution hypothesis.<sup><a id="fnref-note-6e616e6461"></a>[1](#fn-note-6e616e6461)</sup>
+My starting claim is that many apparent intelligence failures are failures to instrument the work. The value is vague, nobody can reliably judge the result, or the system has no means to act on its answer. A more capable model can still fail in that arrangement. The July 2025 Project NANDA report gave this problem its memorable “95 percent” headline about unsuccessful enterprise AI. What interests me in that report is where integration and learning broke down.<sup><a id="fnref-note-6e616e6461"></a>[1](#fn-note-6e616e6461)</sup> My hypothesis needs a test of its own.
 
-Take the invoice comparison used below. An assistant can produce a polished payment proposal while missing a discrepancy between the invoice and the authorised order. If the evaluator counts “proposal produced” as “case correctly resolved”, it rewards the appearance of completion. A warranted escalation and a correct proposal need to remain distinguishable from an unauthorised payment. Repairing that measurement makes the capability question answerable; it does not decide the question in the model's favour.
+Take the invoice comparison used below. An assistant can produce a polished payment proposal while missing a discrepancy between the invoice and the authorised order. If the evaluator counts “proposal produced” as “case correctly resolved”, it rewards the appearance of completion. A warranted escalation and a correct proposal need to remain distinguishable from an unauthorised payment. Once the evaluator can tell those outcomes apart, we can ask how often the model gets it right.
 
-This is why I keep saying buy before you build for most teams. The tail from 90 to 99 percent is brutal: edge cases, pipelines, permissions, recovery and reliable operation. Those percentages describe the shape of the effort, not a measured success rate. You win by specifying the value, evaluator and means of action clearly, not by collecting model-zoo stickers. Ship the evaluators with the system.
+This is why I keep saying buy before you build for most teams. Imagine you’re 90 percent of the way there. Getting to 99 is brutal. You’re left with edge cases, pipelines, permissions, recovery and keeping the thing running. Go easy on the model-zoo stickers. Specify the value, the evaluator and the means of action. Ship the evaluators with the system.
 
 <a id="one-yardstick-to-break-every-tired-argument"></a>
 
@@ -44,7 +44,7 @@ This is a conjecture. Its prerequisites make the comparison possible, and a test
 
 The hypothesis does not wave away tacit skill. If the know-how is in the wrists, its contribution has to become observable in the evaluation. Preference learning or inverse reinforcement learning may measure that contribution indirectly in a particular case, and that measurement needs validating too. If a valid evaluator cannot be built within the stated limits, the hypothesis does not apply to that attempt yet. Calling a skill unmeasurable and calling it absent are very different things.
 
-[An invoice comparison](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/) puts the distinction into ordinary work. Preparing a correct proposal and escalating an unresolved discrepancy can both be useful outcomes. Releasing money is another action with its own authority. The complete comparison counts review and correction, not just the speed of the first answer.
+[An invoice comparison](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/compare-complete-execution/) puts the distinction into ordinary work. Preparing a correct proposal and escalating an unresolved discrepancy can both be useful outcomes. Releasing money is another action with its own authority. Keep the clock running through review and correction.
 
 <a id="the-clock-with-its-assumptions-in-view"></a>
 
@@ -84,11 +84,11 @@ Publishing a clock can change the investment, policy or behaviour it tries to fo
 
 ## “But innovation\! But reasoning\! But AGI\!”
 
-Machine novelty is possible without settling the question of sentience. AlphaGo's unfamiliar strategies gave human Go players something new to study.<sup><a id="fnref-note-616c706861676f"></a>[4](#fn-note-616c706861676f)</sup> Search can surprise us. Whether another system can make a useful novel contribution in another domain remains something to test, not a reason to exclude it by definition.
+Machine novelty is possible without settling the question of sentience. AlphaGo's unfamiliar strategies gave human Go players something new to study.<sup><a id="fnref-note-616c706861676f"></a>[4](#fn-note-616c706861676f)</sup> Search can surprise us. Where else can that surprise turn into a useful contribution? We can test that domain by domain.
 
 “AI needs prompts” also confuses an interface with a system. A programme can respond to a feed, webhook or market signal without somebody typing into a chat window. The useful question is what it can observe, how its response is judged and what it can actually do. A familiar textbox tells us little about that whole arrangement.
 
-Automated research could accelerate the change. The possibility of AI systems helping build more capable AI is central to Aschenbrenner's *Situational Awareness* argument.<sup><a id="fnref-note-616363656c65726174696f6e"></a>[5](#fn-note-616363656c65726174696f6e)</sup> It belongs here as a possible influence on the transition, not a guaranteed timetable. A clock would need to measure the contribution rather than borrow the confidence of the story.
+Automated research could accelerate the change. The possibility of AI systems helping build more capable AI is central to Aschenbrenner's *Situational Awareness* argument.<sup><a id="fnref-note-616363656c65726174696f6e"></a>[5](#fn-note-616363656c65726174696f6e)</sup> How much time does that save on the next round of research? That’s the contribution the clock would need to measure.
 
 <a id="agents-still-don-t-buy-jeans"></a>
 
@@ -120,28 +120,28 @@ Pick a yardstick you can measure. Wire an evaluator you can trust. Give it actua
    
    <a id="fn-note-6e616e6461"></a>
    
-   Challapally, Pease, Raskar and Chari, [*The GenAI Divide: State of AI in Business 2025*](https://static1.squarespace.com/static/6500af89e96bbc5786d1da01/t/6920be279a3693773f575e47/1763753511964/ai_report_2025.pdf), July 2025, preliminary findings from January–June 2025. The report combines a review of more than 300 public initiatives, interviews with 52 organisations and 153 conference survey responses. Its definitions and denominators vary; it notes that category sizes and organisational success definitions differ. This supports examining integration and contextual learning, not treating “95 percent” as a representative estimate of all AI projects or a controlled test separating instrumentation from model capability. [↩](#fnref-note-6e616e6461)
+   Challapally, Pease, Raskar and Chari, [*The GenAI Divide: State of AI in Business 2025*](https://static1.squarespace.com/static/6500af89e96bbc5786d1da01/t/6920be279a3693773f575e47/1763753511964/ai_report_2025.pdf), July 2025, preliminary findings from January–June 2025. The report combines a review of more than 300 public initiatives, interviews with 52 organisations and 153 conference survey responses. The categories differ in size and organisations define success differently. That limits the headline figure to the cases studied and leaves open how much of each failure came from the instrumentation or the model. [↩](#fnref-note-6e616e6461)
 
 2. 
    
    <a id="fn-note-686179656b"></a>
    
-   F. A. Hayek, [“The Use of Knowledge in Society”](https://oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945), *American Economic Review* 35(4), September 1945, pp. 519–530. The extension from people responding to price signals to artificial executors is the argument here, not a claim that Hayek established the Agent Execution Hypothesis. [↩](#fnref-note-686179656b)
+   F. A. Hayek, [“The Use of Knowledge in Society”](https://oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945), *American Economic Review* 35(4), September 1945, pp. 519–530. I’m extending Hayek’s argument about people responding to price signals to artificial executors. [↩](#fnref-note-686179656b)
 
 3. 
    
    <a id="fn-note-68616d696c746f6e"></a>
    
-   James D. Hamilton, [“A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle”](https://users.ssc.wisc.edu/~bhansen/718/Hamilton1989.pdf), *Econometrica* 57(2), March 1989. Hidden regimes are a modelling option; naming one supplies neither an observed regime nor a fitted transition clock. [↩](#fnref-note-68616d696c746f6e)
+   James D. Hamilton, [“A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle”](https://users.ssc.wisc.edu/~bhansen/718/Hamilton1989.pdf), *Econometrica* 57(2), March 1989. Whether these regimes appear in the data is a question for the clock to test. [↩](#fnref-note-68616d696c746f6e)
 
 4. 
    
    <a id="fn-note-616c706861676f"></a>
    
-   Demis Hassabis and David Silver, [“AlphaGo's next move”](https://deepmind.google/blog/alphagos-next-move/), 27 May 2017, describes the strategies and subsequent human experimentation. That example concerns Go, not general economic replacement. [↩](#fnref-note-616c706861676f)
+   Demis Hassabis and David Silver, [“AlphaGo's next move”](https://deepmind.google/blog/alphagos-next-move/), 27 May 2017, describes the strategies and subsequent human experimentation. [↩](#fnref-note-616c706861676f)
 
 5. 
    
    <a id="fn-note-616363656c65726174696f6e"></a>
    
-   Leopold Aschenbrenner, [“From AGI to Superintelligence: the Intelligence Explosion”](https://situational-awareness.ai/from-agi-to-superintelligence/), June 2024. This is an acceleration thesis whose conditions and timing need examination, not an empirical result of One Yardstick. [↩](#fnref-note-616363656c65726174696f6e)
+   Leopold Aschenbrenner, [“From AGI to Superintelligence: the Intelligence Explosion”](https://situational-awareness.ai/from-agi-to-superintelligence/), June 2024. Aschenbrenner proposes a mechanism and a timescale for acceleration. [↩](#fnref-note-616363656c65726174696f6e)

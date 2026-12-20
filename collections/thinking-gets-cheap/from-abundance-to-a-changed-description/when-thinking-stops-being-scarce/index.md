@@ -22,7 +22,7 @@ An economic model does not carry every assumption made by the discipline. Its ow
 
 Cheap cognition can put pressure on each of those assumptions without changing them all at once. A machine can draft a contract quickly while the parties still need time to negotiate it. A design can be copied cheaply while permission to manufacture it remains scarce. A firm can automate a task while leaving its contracts, customers and ownership unchanged. The model needs the particular change that matters to its question.
 
-A new parameter value may call for recalculation. If a different input becomes scarce, we need to follow that input and its income. If an actor or relation is missing, we need to add it to the account. Each changes what we have to do next; taking a quantity to an extreme is how we investigate the model, not a reason to decide the result beforehand.
+A new parameter value may call for recalculation. If a different input becomes scarce, we need to follow that input and its income. If an actor or relation is missing, we need to add it to the account. Pushing a quantity to an extreme helps us see which of those problems we face.
 
 <a id="more-cognition-the-same-complement"></a>
 

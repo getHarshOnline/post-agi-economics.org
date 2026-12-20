@@ -18,7 +18,7 @@ The occupational label hides the work of those two hypothetical teams. Capabilit
 
 Exposure measures compare descriptions of work with an assessment of what a technology could do. That can locate an opportunity or a vulnerability. It does not observe a firm's permissions, data quality, integration costs or willingness to change its process. The two teams differ in how far they can reorganise, so the same score leads to two different deployments, and waiting will not make them the same.
 
-Actual adoption also means several things. A person drafting emails, a team using suggestions in every case, and a system closing cases without human intervention are not interchangeable treatments. [Pulito and coauthors' Danish study](https://docs.iza.org/dp18515.pdf) links surveys to employer-worker records and finds adoption associated with firm capacity, digital infrastructure and workforce composition; exposure measures differ in how well they predict it. That is evidence about who adopts, not an estimate of what adoption does to wages.
+Actual adoption also means several things. A person drafting emails, a team using suggestions in every case, and a system closing cases without human intervention are not interchangeable treatments. [Pulito and coauthors' Danish study](https://docs.iza.org/dp18515.pdf) links surveys to employer-worker records and finds adoption associated with firm capacity, digital infrastructure and workforce composition; exposure measures differ in how well they predict it. That helps explain who adopts. What happens to their wages is a further question.
 
 <a id="productivity-can-rise-through-different-routes"></a>
 
@@ -38,7 +38,7 @@ A deployment can also change demand for the work. [A buyer finding the answer ne
 
 Humlum and Vestergaard's 13 March 2026 study links surveys in eleven exposed Danish occupations to administrative records through December 2024. In its adopter comparison, differential earnings and recorded-hours effects are near zero, with effects larger than about 2% ruled out over the two years after ChatGPT's launch. Yet tasks change and new oversight work appears.<sup><a id="fnref-note-64656e6d61726b"></a>[2](#fn-note-64656e6d61726b)</sup> A small average difference between adopters and non-adopters is compatible with substantial reorganisation. A change that reached adopters and non-adopters alike is not identified directly by that comparison.
 
-Expectations are another observation. The March 2026 revision of Yotzov and coauthors' firm survey covers almost 6,000 executives in the US, UK, Germany and Australia. Most report little employment or productivity impact over the preceding three years, while expecting larger changes over the next three. These are reports and forecasts, not a randomised estimate of adoption's effect.<sup><a id="fnref-note-6669726d73"></a>[3](#fn-note-6669726d73)</sup> Its October 2026 revision adds countries and a later survey and is a separate observation.
+Expectations are another observation. The March 2026 revision of Yotzov and coauthors' firm survey covers almost 6,000 executives in the US, UK, Germany and Australia. Most report little employment or productivity impact over the preceding three years, while expecting larger changes over the next three. The executives are comparing their own experience with their expectations.<sup><a id="fnref-note-6669726d73"></a>[3](#fn-note-6669726d73)</sup> The October 2026 revision adds countries and a later survey, giving us a separate observation.
 
 <a id="early-career-harm-deserves-a-specific-explanation"></a>
 
@@ -62,7 +62,7 @@ Highfill and Samuels' July 2026 BEA study adds another gap: stated intentions do
 
 ## Following the gain to the worker
 
-The support study can reveal a mechanism by which assistance helps a novice. The hiring study can reveal a troubling change without observing that mechanism. Connecting them needs evidence on deployment and the same workers or firms, not just a shared date or the word “AI”.
+The support study can reveal a mechanism by which assistance helps a novice. The hiring study can reveal a troubling change without observing that mechanism. To connect the two, we’d have to follow deployment and hiring in the same firms or among the same workers.
 
 A convincing account connects actual use to quality-adjusted output, full operating cost, prices, hours, employment and pay. It then asks whether the effects persist, spill over to competitors, or shift expenditure between products rather than expand it. The result may be augmentation in one setting and displacement in another. That heterogeneity is the finding to explain, not noise to average out. Even established production gains leave [the household's ability to buy the output](https://post-agi-economics.org/collections/thinking-gets-cheap/who-gets-the-gain/from-capability-to-economic-consequence/productivity-and-purchasing-power/) to be explained. Lower prices, changed hours, wages and income claims can move its purchasing power in different directions; the worker's place in production is one part of that larger account.
 
@@ -76,7 +76,7 @@ A convincing account connects actual use to quality-adjusted output, full operat
    
    <a id="fn-note-64656e6d61726b"></a>
    
-   Humlum and Vestergaard, [Still Waters, Rapid Currents](https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf), RFBerlin DP 078/26, 13 March 2026. The bound concerns relative changes for the stated comparison and period, not every effect of AI on the economy. [↩](#fnref-note-64656e6d61726b)
+   Humlum and Vestergaard, [Still Waters, Rapid Currents](https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf), RFBerlin DP 078/26, 13 March 2026. The bound applies to the difference between the two groups over those two years. [↩](#fnref-note-64656e6d61726b)
 
 3. 
    

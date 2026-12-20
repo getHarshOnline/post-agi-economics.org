@@ -60,7 +60,7 @@ Who ensures the system gives the output you actually need? It is not a determini
 
 The apple-support system for Indian bachelors gradually moves from human support towards an AI autopilot. In this scenario, as the checks accumulate and the operational knowledge settles into the system, all three problems start going away: the answers get consistent, staff turnover hurts less and the boundaries around information hold. It becomes the obvious choice once the complete comparison works in its favour.
 
-Think of the pursuit of a 99.99999% accuracy service-level agreement. You keep doubling the time and effort for every nine you cross (my shorthand for how hard each further nine gets, not a measured scaling law). That work is your transition period.
+Say you’ve promised 99.99999% accuracy in your service-level agreement. Imagine doubling the time and effort for every nine you add. That work is your transition period.
 
 <a id="then-sell-a-banana"></a>
 
@@ -88,7 +88,7 @@ The people with the most relevant skills perform quality assurance and alignment
 
 This is why the token matters. When we describe distribution's skewed power law, we are looking at attention on the buying side: who can reach a customer, win trust and make an offer? The Red Pill changes what can be supplied. Instead of selling only an agency engagement or a product, someone contributes to a web of reusable intelligence, checked by people with specific skills.
 
-That would be a different economy of exchange. The valuable token would be intelligence itself. By token I mean the separable unit of capability this scenario proposes, without claiming that a blockchain token, payment instrument or market already makes that unit possible.
+That would be a different economy of exchange. The valuable token would be intelligence itself. By token I mean that one piece of capability you could separate out and put to work elsewhere.
 
 <a id="early-enough-to-build"></a>
 
@@ -98,7 +98,7 @@ If this is the direction of travel, it is not too late. It may be as early as it
 
 Think of businesses collecting data in the early 2000s and 2010s, before their analytical tools could make full use of it. Some of that accumulated history became useful when the tools improved. My suggestion follows the same pattern: build and retain operational intelligence while we work out how to make it transferable. Know what the operation does, where it fails, what the skilled person notices and what makes a result acceptable.
 
-In this scenario, the more specific and separable the useful piece, the sooner someone else can adopt it. A capability that solves an identifiable problem has a place in a network of intelligence. That is what I imagine becoming practical AI for everyone. It is my hypothesis about adoption, and narrowness by itself guarantees no demand or income.
+My bet is that the more specific and separable the useful piece, the sooner someone else can adopt it. Somebody still has to want that piece and be willing to pay for it. That’s how I imagine a network of intelligence becoming practical AI for everyone.
 
 I'll admit it sounds like a fairy tale: free markets and human alignment magically cooperate, freeing us from the shackles of whatever, blah blah blah. There is a lot of work between the premise and that world. We still have to make the pieces transferable, make the quality assurance meaningful and make the exchange reward the people doing it.
 

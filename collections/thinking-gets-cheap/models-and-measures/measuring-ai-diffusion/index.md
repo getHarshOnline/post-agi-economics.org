@@ -39,7 +39,7 @@ The measured rate rises from 20 to 50 percent solely because the event changes. 
 
 ## Expectations, access and use are different observations
 
-An executive's plan to adopt is not observed adoption. Access to a tool does not show that people use it. Recent use does not show that it completes work at the required quality. Self-reported time saved does not show where the saving went. Yotzov and coauthors' 2026 executive survey separately asks about current use, reported past effects and expected future effects.<sup><a id="fnref-note-6669726d2d64617461"></a>[2](#fn-note-6669726d2d64617461)</sup> Those categories can disagree without any respondent being inconsistent: firms may expect a larger change than they have experienced. An adoption model that blends them into one state loses that information. It may also confuse anticipation with the effect of deployed technology.
+An executive plans to adopt a tool. Who actually gets access? Who uses it? Does the work meet the required standard? If someone reports saving an hour, where did that hour go? Yotzov and coauthors' 2026 executive survey asks separately about current use, reported past effects and expected future effects.<sup><a id="fnref-note-6669726d2d64617461"></a>[2](#fn-note-6669726d2d64617461)</sup> A firm can expect much larger changes than it has experienced. Combine those responses into one measure of adoption and some of tomorrow’s expectations will look like results today.
 
 <a id="selection-can-look-like-a-treatment-effect"></a>
 
@@ -59,7 +59,7 @@ A consistent series can follow a local frontier: a defined kind of use among a s
    
    <a id="fn-note-62746f73"></a>
    
-   The [Business Trends and Outlook Survey](https://www.census.gov/programs-surveys/btos.html) covers US employer businesses, excluding farms. It asks about AI use during the preceding two weeks and expected use over the next six months. The [Census Bureau's May 2026 account](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html) examines responses collected from 14 December 2025 to 3 May 2026, after the wording changed on 17 November 2025. Its use rates count businesses, not the share of their work performed by AI. [↩](#fnref-note-62746f73)
+   The [Business Trends and Outlook Survey](https://www.census.gov/programs-surveys/btos.html) covers US employer businesses, excluding farms. It asks about AI use during the preceding two weeks and expected use over the next six months. The [Census Bureau's May 2026 account](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html) examines responses collected from 14 December 2025 to 3 May 2026, after the wording changed on 17 November 2025. The rate measures the share of businesses using AI. How much work they give it is a separate question. [↩](#fnref-note-62746f73)
 
 2. 
    

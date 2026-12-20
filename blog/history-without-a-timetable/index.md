@@ -56,4 +56,4 @@ For cheaper cognition, the question returns in a new form. Once producing an ans
    
    <a id="fn-note-726f79616c74696573"></a>
    
-   [Spotify's royalty guide](https://artists.spotify.com/en/royalties-guide), checked 16 November 2026, describes the service's payment arrangements. It supports the distinction between delivery, the right to receive payment and the artist's contractual share; it does not establish every streaming market's distribution of income. [↩](#fnref-note-726f79616c74696573)
+   [Spotify's royalty guide](https://artists.spotify.com/en/royalties-guide), as of 16 November 2026, explains how Spotify pays rights holders and how the artist’s share depends on their agreement. [↩](#fnref-note-726f79616c74696573)

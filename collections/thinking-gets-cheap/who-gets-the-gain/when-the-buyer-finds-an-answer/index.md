@@ -18,7 +18,7 @@ This gives AI deployment an economic path different from saving minutes on an un
 
 One study has measured the buyers' side of a production gain. [Fang and coauthors' June 2026 paper](https://arxiv.org/html/2510.12049v6) examines seven randomised GenAI workflow experiments on one cross-border retail platform in 2023–24. They span service, matching, advertising and seller assistance. Sales effects range from no detectable effect to 16.3 percent against the workflow's existing practice. The gains operate mainly through more people buying, rather than bigger carts; returns and ratings do not deteriorate in the reported comparisons.
 
-Annualising the four positive sales effects gives an estimated USD 4.6–5.2 in additional sales per consumer, assuming linear addition without workflow overlap or synergies. It is a calculation from short experimental periods, not a year of observed extra sales. The study does not observe the full capital, engineering, inference and organisational costs, so the sales estimate is not net return. The result stands: particular deployed workflows changed purchases in a randomised comparison.
+What would those four positive effects add up to over a year? Extrapolating from the short experiments gives an estimated USD 4.6–5.2 in additional sales per consumer, assuming the effects add linearly and the workflows neither overlap nor reinforce each other. To get from sales to net return we’d need the full capital, engineering, inference and organisational costs. What the randomised comparison shows directly is that particular workflows changed purchases.
 
 <a id="a-transaction-becomes-possible"></a>
 

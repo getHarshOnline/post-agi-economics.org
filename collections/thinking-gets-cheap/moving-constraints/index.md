@@ -4,7 +4,7 @@ Title: Where the constraint moves
 
 The next scarce thing can command attention without commanding all the income attributed to it. A necessary connection may be supplied competitively, reserved by contract or controlled exclusively. Each arrangement changes the bargain around the same physical contribution.
 
-[A claim on value](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/scarcity-and-rent/) depends on alternatives: who can reach another provider, how long expansion takes and which rights permit access. The ability to charge for a bottleneck is therefore an economic relationship to explain, not a property that follows automatically from its technical importance.
+[A claim on value](https://post-agi-economics.org/collections/thinking-gets-cheap/moving-constraints/scarcity-and-rent/) depends on alternatives. Even when one supplier controls an indispensable input, how much can it charge? That depends on who can reach another provider, how long expansion takes and which rights permit access.
 
 The horizon joins those questions. A high price can finance new supply, and new supply can remove the premium. A useful bridge need not remain a toll road.
 

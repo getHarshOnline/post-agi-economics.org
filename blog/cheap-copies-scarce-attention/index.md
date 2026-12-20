@@ -43,7 +43,7 @@ An explanation and a reusable capability are also different goods. A working sup
 
 ## A smaller audience can become worth serving
 
-Lower creation cost can make a specialised report or service viable at a smaller scale. This is a real change in the feasible business model: a need too narrow to support a costly production process may sustain a cheaper one. Its income still depends on demand and access. A reader can want the specialised work and lack money or time to buy it. Several producers can discover the same need, competing much of the saving into lower prices. A platform can control access to the audience, while a direct relationship may give the producer another route. Willingness and ability to pay, alternatives, distribution cost and retention determine which of these arrangements lasts. Relevance therefore creates a reason to choose, not a guaranteed margin. Lower cost can benefit the audience even when competition leaves little surplus with any one producer.
+Lower creation cost can make a specialised report or service viable at a smaller scale. Its income still depends on demand and access. A reader can want the specialised work and lack money or time to buy it. Several producers can discover the same need, competing much of the saving into lower prices. A platform can control access to the audience, while a direct relationship may give the producer another route. Willingness and ability to pay, alternatives, distribution cost and retention determine which of these arrangements lasts. Lower cost can benefit the audience even when competition leaves little surplus with any one producer.
 
 <a id="distribution-can-feed-back-into-the-product"></a>
 
@@ -61,7 +61,7 @@ That makes a narrow audience interesting in another way. A producer who understa
 
 Summarising, filtering and retrieval move part of the selection process into systems. A person might then inspect fewer sources directly while using more of their content. The constraint changes again: source quality, permitted access, objectives and the ability to inspect a consequential conclusion become part of the service.
 
-A producer may optimise for the filter rather than the ultimate reader. What the filter lets through influences whose work becomes visible, just as a publication's editorial policy or a search ranking can. Processing a document also differs from granting it authority: an agent needs a reason to rely on a claim, not merely the ability to extract its sentences.
+A producer may optimise for the filter rather than the ultimate reader. What the filter lets through influences whose work becomes visible, just as a publication's editorial policy or a search ranking can. Once an agent has extracted a claim from a document, what gives it reason to rely on that claim?
 
 The economic question follows what useful selection costs, whose purposes it serves and what control the user retains. Delegation can make a wider range of material usable, and the relationships and responsibilities around its use remain.
 
